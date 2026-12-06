@@ -1,6 +1,6 @@
 # Sources and licenses
 
-No third-party code, libraries, images, icons or font files are used. This table is updated whenever an item is added.
+No third-party code, libraries, images, icons or font files are shipped in `src/`. Tools used only for checks are listed below. This table is updated whenever an item is added.
 
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
