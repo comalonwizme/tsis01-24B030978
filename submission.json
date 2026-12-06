@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "24B030978",
+  "full_name": "Aliaidar Abilmansur",
   "group": "",
   "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "repo_url": "https://github.com/comalonwizme/tsis01-24B030978",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude Code (Anthropic)",
   "vibe_project_url": "",
   "languages": [
     "kk",
