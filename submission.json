@@ -2,7 +2,7 @@
   "student_id": "24B030978",
   "full_name": "Aliaidar Abilmansur",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://24b030978.rf.gd/",
   "repo_url": "https://github.com/comalonwizme/tsis01-24B030978",
   "release_tag": "v1.0",
   "vibe_platform": "Claude Code (Anthropic)",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree anti-bot JavaScript check: visitors without JavaScript (and curl) cannot reach the hosted site; it sets the hosting cookie __test",
+    "Security headers from .htaccess were not observed on the home page HTML response (present on assets and the 404 page)",
+    "WebKit/Safari not tested automatically (Playwright WebKit could not be installed on the test machine)",
+    "Contact form opens the visitor's mail app (mailto); nothing is sent without a configured mail client"
+  ]
 }

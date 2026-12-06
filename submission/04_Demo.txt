@@ -1,4 +1,8 @@
-URL: https://
+URL: https://24b030978.rf.gd/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- InfinityFree runs an anti-bot JavaScript check before the first page view; visitors without JavaScript cannot reach the hosted site, and the host sets one cookie (__test).
+- Security headers from .htaccess were not observed on the home page HTML response (they are sent for assets and the 404 page).
+- WebKit / Safari was not tested automatically.
+- The contact form opens the visitor's own mail app (mailto:); nothing is sent by the site.

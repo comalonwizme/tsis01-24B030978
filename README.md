@@ -17,8 +17,8 @@ A personal website in Kazakh, Russian and English, built through a documented AI
 | What | URL |
 | --- | --- |
 | Repository | https://github.com/comalonwizme/tsis01-24B030978 |
-| Live site (HTTPS) | TODO(STUDENT): confirm the subdomain; `abilmansur-tsis.freehosting.dev` did not answer over HTTPS on 2026-12-06 |
-| Release | tag `v1.0` (created at launch) |
+| Live site (HTTPS) | https://24b030978.rf.gd/ |
+| Release | tag `v1.0` |
 
 ## Scope
 
