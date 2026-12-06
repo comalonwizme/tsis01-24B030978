@@ -1,0 +1,41 @@
+== / -> https://24b030978.rf.gd/?i=1 status 200
+   cache-control: no-cache
+   connection: keep-alive
+   content-encoding: br
+   content-type: text/html
+   expires: Thu, 01 Jan 1970 00:00:01 GMT
+   server: openresty
+   transfer-encoding: chunked
+   vary: Accept-Encoding
+== /assets/css/styles.css -> https://24b030978.rf.gd/assets/css/styles.css status 200
+   cache-control: max-age=2592000, public, proxy-revalidate, must-revalidate
+   content-encoding: br
+   content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-in
+   content-type: text/css
+   etag: W/"24b3-661fb17960080"
+   expires: Tue, 05 Jan 2027 18:16:58 GMT
+   last-modified: Sun, 06 Dec 2026 18:15:20 GMT
+   permissions-policy: camera=(), microphone=(), geolocation=()
+   referrer-policy: strict-origin-when-cross-origin
+   server: openresty
+   vary: Accept-Encoding
+   x-content-type-options: nosniff
+   x-frame-options: DENY
+== /no-such-page -> https://24b030978.rf.gd/no-such-page status 404
+   cache-control: public, proxy-revalidate
+   connection: keep-alive
+   content-encoding: br
+   content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-in
+   content-type: text/html; charset=UTF-8
+   etag: W/"abd-661fb17965a58"
+   last-modified: Sun, 06 Dec 2026 18:15:20 GMT
+   permissions-policy: camera=(), microphone=(), geolocation=()
+   referrer-policy: strict-origin-when-cross-origin
+   server: openresty
+   strict-transport-security: max-age=31536000
+   transfer-encoding: chunked
+   vary: Accept-Encoding
+   x-content-type-options: nosniff
+   x-frame-options: DENY
+cookies: [('__test', '24b030978.rf.gd')]
+plain-scheme request status: 301 https://24b030978.rf.gd/

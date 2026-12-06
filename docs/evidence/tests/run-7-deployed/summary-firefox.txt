@@ -1,0 +1,100 @@
+=== firefox 159.0 on 24b030978.rf.gd (https) at 2026-12-06 23:18:35
+PASS C01
+      PASS click lang-kk: html lang=kk pressed=['lang-kk']
+      PASS click lang-ru: html lang=ru pressed=['lang-ru']
+      PASS click lang-en: html lang=en pressed=['lang-en']
+      PASS click lang-kk: html lang=kk pressed=['lang-kk']
+PASS C02
+      PASS kk: title='Aliaidar Abilmansur — студент-әзірлеуші, ҚБТУ' desc=True alt=True navMismatch=[] textMismatch=[]
+      PASS ru: title='Aliaidar Abilmansur — студент-разработчик, КБТУ' desc=True alt=True navMismatch=[] textMismatch=[]
+      PASS en: title='Aliaidar Abilmansur — student developer, KBTU' desc=True alt=True navMismatch=[] textMismatch=[]
+      PASS kk: title='Aliaidar Abilmansur — студент-әзірлеуші, ҚБТУ' desc=True alt=True navMismatch=[] textMismatch=[]
+PASS C03
+      PASS sections found=['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy'] missing=[]
+PASS C04
+      PASS index: charset=utf-8 viewport=True title='Aliaidar Abilmansur — student developer, KBTU'
+PASS C05
+      PASS kk: images without alt=0
+      PASS ru: images without alt=0
+      PASS en: images without alt=0
+      PASS kk: images without alt=0
+PASS C06
+      PASS kk 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7
+      PASS ru 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7
+      PASS en 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7
+PASS C07
+      PASS anchors checked=['activities', 'contact', 'education', 'intro', 'main', 'plans', 'privacy', 'projects', 'subjects'] missing=[]
+      PASS 200 <BASE_URL>/
+      PASS 200 <BASE_URL>/assets/css/styles.css
+      PASS 200 <BASE_URL>/assets/img/aliaidar-abilmansur.jpg
+      PASS 200 <BASE_URL>/assets/js/i18n.js
+      PASS 200 <BASE_URL>/assets/js/main.js
+      PASS 200 <BASE_URL>/favicon.svg
+      PASS 200 https://comalonwizme.github.io/smart-campus-room-checker/
+      PASS 200 https://github.com/comalonwizme
+      PASS 200 https://github.com/comalonwizme/ashyq_jurek_volunteers
+      PASS 200 https://github.com/comalonwizme/reinforcement-learning-minecraft
+      PASS 200 https://github.com/comalonwizme/smart-campus-room-checker
+      PASS 200 https://t.me/wonsoor
+PASS C08
+      PASS <BASE_URL>/: insecure URL strings=0
+      PASS <BASE_URL>/assets/css/styles.css: insecure URL strings=0
+      PASS <BASE_URL>/assets/js/i18n.js: insecure URL strings=0
+      PASS <BASE_URL>/assets/js/main.js: insecure URL strings=0
+      PASS insecure network requests=[]
+PASS C09
+      PASS index console/page errors=[]
+      PASS kk 375px errors=[]
+      PASS ru 375px errors=[]
+      PASS en 375px errors=[]
+      PASS missing path: unexpected errors=[] (expected 404 messages ignored=0)
+      PASS 404 errors=[]
+      PASS kk form errors=[]
+      PASS ru form errors=[]
+      PASS en form errors=[]
+FAIL C10
+      FAIL missing path: status=200 site 404 page with language buttons=True
+PASS C11
+      PASS 404.html kk: html lang=kk title='Бет табылмады — Aliaidar Abilmansur'
+      PASS 404.html ru: html lang=ru title='Страница не найдена — Aliaidar Abilmansur'
+      PASS 404.html en: html lang=en title='Page not found — Aliaidar Abilmansur'
+      PASS home link present=True
+      PASS home link leads to <BASE_URL>/
+PASS C12
+      PASS kk empty submit: messages match=True focus=cf-name sample='Электрондық пошта мекенжайыңызды жазыңыз.'
+      PASS kk invalid e-mail message shown in kk=True
+      PASS ru empty submit: messages match=True focus=cf-name sample='Введите адрес e-mail.'
+      PASS ru invalid e-mail message shown in ru=True
+      PASS en empty submit: messages match=True focus=cf-name sample='Please enter your e-mail address.'
+      PASS en invalid e-mail message shown in en=True
+PASS C13
+      PASS valid form: status='Your e-mail app should open now with the message ready. If nothing happens, your device may have no e-mail app set up.'
+PASS C14
+      PASS 1280px: hash=#projects heading top=133 header bottom=57
+      PASS 375px: hash=#projects heading top=153 header bottom=97
+PASS C15
+      PASS after clicking RU and reload: html lang=ru stored='ru'
+      PASS localStorage keys=['lang']
+      PASS stored en + ?lang=kk: html lang=kk
+PASS C16
+      PASS first Tab focus=skip-link
+      PASS Tab reaches language buttons=True (28 stops)
+      PASS focus without visible outline=[]
+PASS C17
+      PASS education entries=2 (need KBTU + previous school)
+      PASS subject items=8 (need 5-8)
+PASS C18
+      PASS NeuroDent card links/images=[0]
+PASS C19
+      PASS kk: privacy storage statement shown=True
+      PASS ru: privacy storage statement shown=True
+      PASS en: privacy storage statement shown=True
+FAIL C20
+      FAIL JS disabled: page content not reached (url=<BASE_URL>/, title='')
+      PASS localStorage blocked: switch to kk -> html lang=kk errors=[]
+PASS C21
+      PASS kk: axe violations=[]
+      PASS ru: axe violations=[]
+      PASS en: axe violations=[]
+
+SUMMARY: 2 failing check group(s)

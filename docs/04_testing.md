@@ -61,6 +61,7 @@ Run results (local server, 2026-12-06):
 | 4. After refactoring (exchange 05) | `docs/evidence/tests/run-4-refactoring/` | 20/21 | 20/21 | C17 (unchanged; behaviour preserved). `check_i18n.py`: OK, 89 keys per language, 1 expected warning |
 | 5. After review fixes (exchange 06) | `docs/evidence/tests/run-5-review/` | 20/21 | 20/21 | C17 (unchanged); no-JS form hidden (T-30); 0 axe violations |
 | 6. After the student's content facts (exchange 09) | `docs/evidence/tests/run-6-content/` | 21/21 | 21/21 | none; 0 axe violations |
+| 7. Hosted site https://24b030978.rf.gd (exchange 07) | `docs/evidence/tests/run-7-deployed/` | 19/21 | 19/21 | C10 and C20: hosting anti-bot check (see 06_deployment.md); 0 axe violations |
 
 ## Traceability (AC → test → result)
 
@@ -78,15 +79,15 @@ Generated from `requirements.csv` and `tests.csv` by `docs/evidence/scripts/trac
 | AC-07 | US-04 | FR-04 | T-07, T-32 | FAIL, PASS | PASS |
 | AC-08 | US-04 | FR-04 | T-08, T-24 | FAIL, PASS | PASS |
 | AC-09 | US-05 | FR-07 | T-09 | PASS | PASS |
-| AC-10 | US-05 | FR-07 | T-10 | PASS | PASS |
+| AC-10 | US-05 | FR-07 | T-10, T-36 | PASS, FAIL | FAIL |
 | AC-11 | US-06 | FR-09 | T-11 | PASS | PASS |
-| AC-12 | US-06 | FR-09 | T-12, T-25 | FAIL, PASS | PASS |
+| AC-12 | US-06 | FR-09 | T-12, T-25, T-35 | FAIL, PASS, FAIL | FAIL |
 | AC-13 | US-07 | FR-12 | T-13, T-14, T-26 | PASS, FAIL, PASS | PASS |
-| AC-14 | US-08 | FR-10 | T-15 | PASS | PASS |
+| AC-14 | US-08 | FR-10 | T-15, T-38 | PASS, PASS | PASS |
 | AC-15 | US-09 | FR-11 | T-16 | PASS | PASS |
 
-Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS), T-30 (security, PASS), T-31 (accessibility, PASS), T-33 (manual, PASS).
-Totals: 33 tests, 27 PASS, 6 FAIL.
+Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS), T-30 (security, PASS), T-31 (accessibility, PASS), T-33 (manual, PASS), T-34 (deployed, FAIL), T-37 (deployed, FAIL).
+Totals: 38 tests, 28 PASS, 10 FAIL.
 <!-- traceability:end -->
 
 ## Manual user testing
