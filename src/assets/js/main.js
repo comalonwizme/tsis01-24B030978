@@ -40,12 +40,6 @@
     form.hidden = false;
 
     var EMAIL_RE = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[^\s@.]{2,}$/;
-    // Keep the max values in step with the maxlength attributes in index.html.
-    var LIMITS = {
-      name: { min: 2, max: 80 },
-      email: { max: 120 },
-      message: { min: 10, max: 2000 }
-    };
     var fields = {
       name: form.elements.namedItem('name'),
       email: form.elements.namedItem('email'),
@@ -55,16 +49,19 @@
     var submitted = false;
 
     var rules = {
-      name: function (v) { return inRange(v, LIMITS.name) ? null : 'form.error.name'; },
+      name: function (v) { return inRange(v, fields.name) ? null : 'form.error.name'; },
       email: function (v) {
         if (!v) return 'form.error.emailRequired';
-        return (v.length <= LIMITS.email.max && EMAIL_RE.test(v)) ? null : 'form.error.email';
+        return (inRange(v, fields.email) && EMAIL_RE.test(v)) ? null : 'form.error.email';
       },
-      message: function (v) { return inRange(v, LIMITS.message) ? null : 'form.error.message'; }
+      message: function (v) { return inRange(v, fields.message) ? null : 'form.error.message'; }
     };
 
-    function inRange(value, limit) {
-      return value.length >= limit.min && value.length <= limit.max;
+    // R-14: limits come from the minlength / maxlength attributes in index.html (single source).
+    function inRange(value, input) {
+      var min = input.minLength > 0 ? input.minLength : 0;
+      var max = input.maxLength > 0 ? input.maxLength : Infinity;
+      return value.length >= min && value.length <= max;
     }
 
     function check(name) {
