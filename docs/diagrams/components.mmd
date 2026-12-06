@@ -6,9 +6,10 @@ flowchart LR
       index["index.html<br/>all data-sections"]
       e404["404.html"]
       css["assets/css/styles.css<br/>custom properties, mobile first"]
-      i18n["assets/js/i18n.js<br/>{kk, ru, en} strings"]
-      main["assets/js/main.js<br/>language switching, nav, form validation"]
+      i18n["assets/js/i18n.js<br/>{kk, ru, en} strings + language engine"]
+      main["assets/js/main.js<br/>button wiring, form validation"]
       ht[".htaccess<br/>HTTPS redirect, 404, headers"]
+      robots["robots.txt"]
     end
     docs["docs/, ai/, submission/<br/>evidence package"]
   end
@@ -23,8 +24,8 @@ flowchart LR
   e404 --> css
   e404 --> i18n
   e404 --> main
-  main -->|reads strings| i18n
-  main -->|language only| ls[("localStorage")]
+  main -->|"I18n.setLanguage(), I18n.t()"| i18n
+  i18n -->|language only| ls[("localStorage")]
   SRC -->|manual upload: File Manager / FTPS| apache
   ht -->|configures| apache
   visitor -->|HTTPS GET| apache

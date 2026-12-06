@@ -73,9 +73,10 @@ flowchart LR
       index["index.html<br/>all data-sections"]
       e404["404.html"]
       css["assets/css/styles.css<br/>custom properties, mobile first"]
-      i18n["assets/js/i18n.js<br/>{kk, ru, en} strings"]
-      main["assets/js/main.js<br/>language switching, nav, form validation"]
+      i18n["assets/js/i18n.js<br/>{kk, ru, en} strings + language engine"]
+      main["assets/js/main.js<br/>button wiring, form validation"]
       ht[".htaccess<br/>HTTPS redirect, 404, headers"]
+      robots["robots.txt"]
     end
     docs["docs/, ai/, submission/<br/>evidence package"]
   end
@@ -90,8 +91,8 @@ flowchart LR
   e404 --> css
   e404 --> i18n
   e404 --> main
-  main -->|reads strings| i18n
-  main -->|language only| ls[("localStorage")]
+  main -->|"I18n.setLanguage(), I18n.t()"| i18n
+  i18n -->|language only| ls[("localStorage")]
   SRC -->|manual upload: File Manager / FTPS| apache
   ht -->|configures| apache
   visitor -->|HTTPS GET| apache
@@ -107,12 +108,13 @@ src/
 ├── index.html            main page, all eight data-sections
 ├── 404.html              trilingual error page (same header and language buttons)
 ├── .htaccess             HTTPS redirect, ErrorDocument 404, security headers, CSP
-├── favicon.svg           own SVG
+├── favicon.svg           own SVG (also the header monogram image)
+├── robots.txt            allows all crawlers
 └── assets/
     ├── css/styles.css    design tokens (custom properties), mobile-first layout
     └── js/
-        ├── i18n.js       window.I18N = { kk: {...}, ru: {...}, en: {...} }
-        └── main.js       language resolution and switching, nav state, contact form
+        ├── i18n.js       string table { kk, ru, en } + engine: resolve, apply, setLanguage (window.I18n)
+        └── main.js       applies the resolved language, wires the buttons, validates the contact form
 ```
 
 Page structure of `index.html` (landmarks in brackets):

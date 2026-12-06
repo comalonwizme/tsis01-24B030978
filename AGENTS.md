@@ -19,7 +19,11 @@ python3 -m http.server -d src 8000
 ls docs/evidence/scripts/
 
 # Before tagging a release: no insecure (non-HTTPS) URLs and no TODO(STUDENT) left in src/
-grep -rnE "http:/{2}" src/ ; grep -rn "TODO(STUDENT)" src/
+grep -rnE "http:/{2}" src/ | grep -v "xmlns=" ; grep -rn "TODO(STUDENT)" src/
+# (the only allowed match is the SVG namespace identifier in favicon.svg: it is never fetched)
+
+# Smoke check (Playwright): lang, title, overflow at 375 px, console errors, alt text, screenshots
+python docs/evidence/scripts/smoke_check.py BASE_URL [SCREENSHOT_DIR PREFIX]
 
 # Release
 git tag v1.0 && git push origin v1.0
@@ -29,7 +33,7 @@ git tag v1.0 && git push origin v1.0
 
 Structure:
 - Keep the course template layout exactly (case-sensitive): `README.md`, `AGENTS.md`, `LICENSES.md`, `submission.json`, `src/`, `docs/`, `ai/`, `submission/`. Do not add new top-level folders; helper scripts go in `docs/evidence/scripts/`.
-- `src/` must equal what is uploaded to InfinityFree `htdocs`: `index.html`, `404.html`, `.htaccess`, `favicon.svg`, `assets/css/styles.css`, `assets/js/i18n.js`, `assets/js/main.js`.
+- `src/` must equal what is uploaded to InfinityFree `htdocs`: `index.html`, `404.html`, `.htaccess`, `favicon.svg`, `robots.txt`, `assets/css/styles.css`, `assets/js/i18n.js`, `assets/js/main.js`.
 - No build step, no framework, no npm dependencies in `src/`. System font stack only.
 
 i18n:
