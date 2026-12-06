@@ -291,8 +291,7 @@ section + section { border-top: var(--border-width) solid var(--border); margin-
 .field [aria-invalid="true"] { border: var(--border-strong) solid var(--error); }
 .error { margin: 0; color: var(--error); font-size: var(--text-sm); }
 .error:empty { display: none; }
-.status { margin: 0; }
-.status:empty { display: none; }
+.status { margin: 0; }  /* R-07: always rendered so the live region is announced reliably */
 .form .button { justify-self: start; }
 
 /* 404 page */
