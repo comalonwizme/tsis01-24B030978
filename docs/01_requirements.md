@@ -88,7 +88,7 @@ Iteration 2 (quality and launch): contact form, 404 page, security headers, acce
 | BL-10 | Trilingual 404 page with language buttons | FR-12, US-07 | medium | 2 |
 | BL-11 | Accessibility pass: skip link, focus styles, contrast, `aria-pressed`, reduced motion | NFR-03, NFR-02, US-09 | high | 2 |
 | BL-12 | `.htaccess`: HTTPS redirect, `ErrorDocument 404`, security headers and CSP | NFR-05 | high | 2 |
-| BL-13 | Automated checks (links, http:// scan, i18n key parity) and test table | NFR-07, NFR-08 | medium | 2 |
+| BL-13 | Automated checks (links, insecure-URL scan, i18n key parity) and test table | NFR-07, NFR-08 | medium | 2 |
 | BL-14 | Deployment to InfinityFree over HTTPS, hosted checks, tag v1.0 | NFR-05, NFR-08 | high | 2 |
 
 ## Changes after supervision checkpoints
