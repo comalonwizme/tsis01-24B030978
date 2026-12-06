@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Aliaidar Abilmansur — student developer, KBTU</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Aliaidar Abilmansur, 3rd-year KBTU student and sole developer of NeuroDent, a dental clinic management SaaS: education, projects, skills and contact.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#intro">
+        <img class="brand-mark" src="favicon.svg" width="32" height="32" alt="Monogram AA, logo of Aliaidar Abilmansur's website" data-i18n-attr="alt:brand.alt">
+        <span class="brand-name">Aliaidar Abilmansur</span>
+      </a>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">Қазақша</button>
+        <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">English</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Sections" data-i18n-attr="aria-label:nav.label">
+    <ul>
+      <li><a href="#education" data-i18n="nav.education">Education</a></li>
+      <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+      <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+    </ul>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section id="intro" data-section="intro" aria-labelledby="intro-title" class="intro">
+      <p class="kicker" data-i18n="intro.kicker">3rd-year bachelor's student · KBTU, Almaty</p>
+      <h1 id="intro-title">Aliaidar Abilmansur</h1>
+      <p class="lead" data-i18n="intro.lead">I am a 3rd-year student at KBTU and the sole developer of NeuroDent, a dental clinic management SaaS: I built all of its modules, from registration to CRM, together with Docker, automated tests and CI/CD.</p>
+      <p data-i18n="intro.seeking">I am looking for a software engineer role in backend, full-stack or ML development.</p>
+      <p class="actions">
+        <a class="button" href="#projects" data-i18n="intro.ctaProjects">See projects</a>
+        <a class="button button-quiet" href="#contact" data-i18n="intro.ctaContact">Contact me</a>
+      </p>
+      <h2 class="minor" data-i18n="skills.title">Skills</h2>
+      <ul class="tags">
+        <li>C++</li>
+        <li>Go</li>
+        <li>Python</li>
+        <li>TypeScript</li>
+        <li>Docker</li>
+        <li data-i18n="skills.tests">Automated tests</li>
+        <li>CI/CD</li>
+      </ul>
+      <p class="muted" data-i18n="skills.languages">Languages: Kazakh, Russian, English (B2)</p>
+    </section>
+
+    <section id="education" data-section="education" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="edu.title">Education</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+          <p class="meta" data-i18n="edu.kbtu.meta">Almaty · 2024–2028</p>
+          <p data-i18n="edu.kbtu.degree">Bachelor's degree, 3rd year</p>
+          <!-- TODO(STUDENT): replace "ВТиПО" with the official programme name in kk / ru / en (i18n key edu.kbtu.programme). -->
+          <p data-i18n="edu.kbtu.programme">Programme: ВТиПО</p>
+        </article>
+        <!-- TODO(STUDENT): previous high school card (name, city, graduation year) in kk / ru / en. Not shown until the facts are provided. -->
+      </div>
+    </section>
+
+    <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
+      <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+      <!-- TODO(STUDENT): 5–8 completed subjects, one accurate line each, in kk / ru / en. -->
+    </section>
+
+    <section id="activities" data-section="activities" aria-labelledby="activities-title">
+      <h2 id="activities-title" data-i18n="activities.title">Interests, achievements and activities</h2>
+      <!-- TODO(STUDENT): hobbies / interests, achievements (or "none"), extracurricular activities, in kk / ru / en. -->
+    </section>
+
+    <section id="projects" data-section="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>NeuroDent</h3>
+          <p class="meta" data-i18n="projects.neurodent.meta">Dental clinic management SaaS · sole developer</p>
+          <p data-i18n="projects.neurodent.body">I built all modules, from registration to CRM, and set up Docker, automated tests and CI/CD.</p>
+          <ul class="tags">
+            <li>Docker</li>
+            <li data-i18n="skills.tests">Automated tests</li>
+            <li>CI/CD</li>
+          </ul>
+          <p class="note" data-i18n="projects.neurodent.note">The code and client data are confidential, so there is no public link or screenshot.</p>
+        </article>
+        <!-- TODO(STUDENT): other public projects with HTTPS links, or remove this comment if there are none. -->
+      </div>
+    </section>
+
+    <section id="plans" data-section="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="plans.title">Plans</h2>
+      <!-- TODO(STUDENT): add details to the career / study plans. -->
+      <p data-i18n="plans.body">I am looking for a software engineer role in backend, full-stack or ML development, and I am continuing my bachelor's studies at KBTU until 2028.</p>
+    </section>
+
+    <section id="contact" data-section="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+      <p data-i18n="contact.intro">Write to me with this form: it opens your own e-mail app with the message ready to send. The site stores nothing.</p>
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="cf-name" data-i18n="form.name">Your name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="cf-name-error">
+          <p class="error" id="cf-name-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="cf-email" data-i18n="form.email">Your e-mail</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="120" inputmode="email" aria-describedby="cf-email-error">
+          <p class="error" id="cf-email-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="cf-message" data-i18n="form.message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" maxlength="2000" aria-describedby="cf-message-error"></textarea>
+          <p class="error" id="cf-message-error" aria-live="polite"></p>
+        </div>
+        <button type="submit" class="button" data-i18n="form.submit">Create e-mail</button>
+        <p class="status" id="cf-status" role="status"></p>
+      </form>
+    </section>
+
+    <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+      <p data-i18n="privacy.storage">This site uses no cookies, analytics or trackers and sends your data nowhere. It keeps only one thing in your browser: the language you chose (localStorage key "lang"). You can delete it at any time in your browser settings.</p>
+      <p data-i18n="privacy.form">The contact form stores nothing: it only opens your own e-mail app.</p>
+      <p data-i18n="privacy.personal">I do not publish my phone number, address, grades or documents here.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-i18n="footer.copy">© 2026 Aliaidar Abilmansur</span> · <a href="#privacy" data-i18n="nav.privacy">Privacy</a> · <a href="#intro" data-i18n="footer.top">Back to top</a></p>
+  </footer>
+</body>
+</html>
