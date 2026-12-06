@@ -42,6 +42,7 @@
 
   <main id="main" tabindex="-1">
     <section id="intro" data-section="intro" aria-labelledby="intro-title" class="intro">
+      <img class="portrait" src="assets/img/aliaidar-abilmansur.jpg" width="160" height="160" alt="Portrait photo of Aliaidar Abilmansur" data-i18n-attr="alt:photo.alt">
       <p class="kicker" data-i18n="intro.kicker">3rd-year bachelor's student · KBTU, Almaty</p>
       <h1 id="intro-title">Aliaidar Abilmansur</h1>
       <p class="lead" data-i18n="intro.lead">I am a 3rd-year student at KBTU and the sole developer of NeuroDent, a dental clinic management SaaS: I built all of its modules, from registration to CRM, together with Docker, automated tests and CI/CD.</p>
@@ -55,7 +56,10 @@
         <li>C++</li>
         <li>Go</li>
         <li>Python</li>
+        <li>Java</li>
         <li>TypeScript</li>
+        <li>JavaScript</li>
+        <li>Angular</li>
         <li>Docker</li>
         <li data-i18n="skills.tests">Automated tests</li>
         <li>CI/CD</li>
@@ -68,10 +72,9 @@
       <div class="cards">
         <article class="card">
           <h3 data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
-          <p class="meta" data-i18n="edu.kbtu.meta">Almaty · 2024–2028</p>
+          <p class="meta" data-i18n="edu.kbtu.meta">Information Technologies · Almaty · 2024–2028</p>
           <p data-i18n="edu.kbtu.degree">Bachelor's degree, 3rd year</p>
-          <!-- TODO(STUDENT): replace "ВТиПО" with the official programme name in kk / ru / en (i18n key edu.kbtu.programme). -->
-          <p data-i18n="edu.kbtu.programme">Programme: ВТиПО</p>
+          <p data-i18n="edu.kbtu.programme">Programme: Computer Systems and Software</p>
         </article>
         <!-- TODO(STUDENT): previous high school card (name, city, graduation year) in kk / ru / en. Not shown until the facts are provided. -->
       </div>
@@ -79,12 +82,47 @@
 
     <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
       <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
-      <!-- TODO(STUDENT): 5–8 completed subjects, one accurate line each, in kk / ru / en. -->
+      <ul class="subjects">
+        <li>
+          <h3 data-i18n="subjects.1.title">Algorithms and Data Structures</h3>
+          <p data-i18n="subjects.1.body">Sorting and searching, trees, graphs and hash tables; analysing time and memory complexity.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.2.title">Programming in C++</h3>
+          <p data-i18n="subjects.2.body">Memory management, pointers, object-oriented programming and the standard library (STL).</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.3.title">Java: Object-Oriented Programming</h3>
+          <p data-i18n="subjects.3.body">Classes, interfaces, inheritance and collections; designing small object-oriented applications.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.4.title">Web Development (JavaScript, TypeScript)</h3>
+          <p data-i18n="subjects.4.body">HTML, CSS, JavaScript and TypeScript for interactive web interfaces.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.5.title">Angular Framework</h3>
+          <p data-i18n="subjects.5.body">Single-page applications with components, services, routing and forms; used in the Volunteer.kz project.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.6.title">Machine Learning</h3>
+          <p data-i18n="subjects.6.body">Regression, classification and model evaluation in Python.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.7.title">Reinforcement Learning</h3>
+          <p data-i18n="subjects.7.body">Agents that learn from rewards (Q-learning, SARSA); final project on GitHub.</p>
+        </li>
+        <li>
+          <h3 data-i18n="subjects.8.title">Go (Golang) and Docker</h3>
+          <p data-i18n="subjects.8.body">HTTP services in Go, packaged into Docker containers.</p>
+        </li>
+      </ul>
     </section>
 
     <section id="activities" data-section="activities" aria-labelledby="activities-title">
       <h2 id="activities-title" data-i18n="activities.title">Interests, achievements and activities</h2>
-      <!-- TODO(STUDENT): hobbies / interests, achievements (or "none"), extracurricular activities, in kk / ru / en. -->
+      <h3 data-i18n="activities.interests.title">Interests</h3>
+      <p data-i18n="activities.interests.body">I enjoy studying algorithms and how a computer works inside: processor and memory, operating systems, threads and concurrency, and how hardware and software work together.</p>
+      <!-- TODO(STUDENT): achievements (or "none") and extracurricular activities, in kk / ru / en. -->
     </section>
 
     <section id="projects" data-section="projects" aria-labelledby="projects-title">
@@ -101,19 +139,36 @@
           </ul>
           <p class="note" data-i18n="projects.neurodent.note">The code and client data are confidential, so there is no public link or screenshot.</p>
         </article>
-        <!-- TODO(STUDENT): other public projects with HTTPS links, or remove this comment if there are none. -->
+        <article class="card">
+          <h3>Volunteer.kz</h3>
+          <p class="meta" data-i18n="projects.volunteer.meta">Web platform · Angular 17, Django 5</p>
+          <p data-i18n="projects.volunteer.body">A volunteering platform for Kazakhstan that connects NGOs with volunteers.</p>
+          <p class="links"><a href="https://github.com/comalonwizme/ashyq_jurek_volunteers" data-i18n="projects.repo">Repository on GitHub</a></p>
+        </article>
+        <article class="card">
+          <h3>Smart Campus Room Checker</h3>
+          <p class="meta" data-i18n="projects.campus.meta">TypeScript · automated tests</p>
+          <p data-i18n="projects.campus.body">A room availability checker made for a Software Engineering practice: fictional data, no login.</p>
+          <p class="links"><a href="https://github.com/comalonwizme/smart-campus-room-checker" data-i18n="projects.repo">Repository on GitHub</a> · <a href="https://comalonwizme.github.io/smart-campus-room-checker/" data-i18n="projects.demo">Live demo</a></p>
+        </article>
+        <article class="card">
+          <h3>Reinforcement Learning: Minecraft</h3>
+          <p class="meta" data-i18n="projects.rl.meta">Reinforcement Learning · final project</p>
+          <p data-i18n="projects.rl.body">Final project for the Reinforcement Learning course.</p>
+          <p class="links"><a href="https://github.com/comalonwizme/reinforcement-learning-minecraft" data-i18n="projects.repo">Repository on GitHub</a></p>
+        </article>
       </div>
+      <p><a href="https://github.com/comalonwizme" data-i18n="projects.more">All public projects on GitHub</a></p>
     </section>
 
     <section id="plans" data-section="plans" aria-labelledby="plans-title">
       <h2 id="plans-title" data-i18n="plans.title">Plans</h2>
-      <!-- TODO(STUDENT): add details to the career / study plans. -->
-      <p data-i18n="plans.body">I am looking for a software engineer role in backend, full-stack or ML development, and I am continuing my bachelor's studies at KBTU until 2028.</p>
+      <p data-i18n="plans.body">I want to grow as an engineer in depth: understand a computer from the hardware level up to the operating system, write efficient multithreaded code and keep getting stronger in algorithms. Right now I am looking for a software engineer role in backend, full-stack or ML development, and I am continuing my bachelor's studies at KBTU until 2028.</p>
     </section>
 
     <section id="contact" data-section="contact" aria-labelledby="contact-title">
       <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
-      <p data-i18n="contact.intro">Write to me with this form: it opens your own e-mail app with the message ready to send. The site stores nothing.</p>
+      <p data-i18n="contact.intro">Write to me with this form (it opens your own e-mail app with the message ready; the site stores nothing) or use the links below.</p>
       <form id="contact-form" class="form" novalidate>
         <div class="field">
           <label for="cf-name" data-i18n="form.name">Your name</label>
@@ -133,6 +188,12 @@
         <button type="submit" class="button" data-i18n="form.submit">Create e-mail</button>
         <p class="status" id="cf-status" role="status"></p>
       </form>
+      <h3 data-i18n="contact.links">Direct contacts</h3>
+      <ul class="contact-links">
+        <li>E-mail: <a href="mailto:aliaidarmm0@gmail.com">aliaidarmm0@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/comalonwizme">github.com/comalonwizme</a></li>
+        <li>Telegram: <a href="https://t.me/wonsoor">@wonsoor</a></li>
+      </ul>
     </section>
 
     <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">

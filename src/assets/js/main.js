@@ -6,9 +6,8 @@
 (function () {
   'use strict';
 
-  // Public contact address for the mailto: link. Empty = not published yet.
-  // TODO(STUDENT): set the professional e-mail you agree to publish.
-  var CONTACT_EMAIL = '';
+  // Public contact address for the mailto: link (approved by the student for publication).
+  var CONTACT_EMAIL = 'aliaidarmm0@gmail.com';
 
   var I18n = window.I18n;
   if (!I18n) return; // i18n.js failed to load: the English HTML stays readable.

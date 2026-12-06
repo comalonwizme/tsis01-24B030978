@@ -235,6 +235,24 @@ section + section { border-top: 1px solid var(--border); margin-top: var(--space
 .card .meta { color: var(--muted); font-size: 0.9375rem; margin-bottom: var(--space-3); }
 .note { color: var(--muted); font-size: 0.9375rem; font-style: italic; }
 
+/* Portrait, subjects, project links, contact links */
+.portrait {
+  display: block;
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: var(--space-4);
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+.subjects { display: grid; gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+.subjects li { padding-left: var(--space-4); border-left: 3px solid var(--accent); }
+.subjects h3 { margin-bottom: var(--space-1); }
+.subjects p { margin: 0; color: var(--muted); }
+.links { font-size: 0.9375rem; }
+.contact-links { padding-left: var(--space-5); }
+.contact-links li { margin-bottom: var(--space-1); }
+
 /* Contact form */
 .form { display: grid; gap: var(--space-4); max-width: 34rem; }
 .field { display: grid; gap: var(--space-1); }
