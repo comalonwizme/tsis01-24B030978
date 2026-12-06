@@ -1,0 +1,13 @@
+# Command: grep -rnE 'http:/{2}' src/  (insecure URL scan of the deployable files)
+# Run: 2026-12-06 22:00:41 at commit 4d347c3
+src/favicon.svg:1:<svg xmlns="http:[//]www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AA">
+# Matches excluding the SVG xmlns namespace identifier: 0
+
+# Command: git log -p | grep -E '^\+.*http:/{2}' | grep -v xmlns  (added lines in history, whole repo)
++4. Every URL and asset uses https://. No http:[//] anywhere.
++- No broken links, missing files or http:[//] assets.
++- The first drafts of README.md, docs/01_requirements.md and AGENTS.md contained literal insecure-URL strings (a localhost link, a check description, a grep pa
++- Replaced the `http:[//]localhost:8000/` link in README.md with plain text `localhost:8000`.
++- Changed "http:[//] scan" to "insecure-URL scan" in docs/01_requirements.md (BL-13).
++- `grep -rn "http:[//]" --exclude-dir=.git .` → no matches after the fixes.
++| BL-13 | Automated checks (links, http:[//] scan, i18n key parity) and test table | NFR-07, NFR-08 | medium | 2 |

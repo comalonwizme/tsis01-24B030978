@@ -1,0 +1,34 @@
+# Command: git log -p | grep -iE "password|token|secret|ftp"
+# Run: 2026-12-06 22:00:34 at commit 4d347c3
+# Matching lines: 33
+# Unique matching lines (manual review below):
+ 13. `git push origin main`: branch in sync with origin/main. Scanned for gmail/password/token/phone patterns: only rule text matched; the only commit author e-mail is the no-reply address.
+13. `git push origin main`: branch in sync with origin/main. Scanned for gmail/password/token/phone patterns: only rule text matched; the only commit author e-mail is the no-reply address.
+2. The repository is public. No passwords, tokens, FTP/hosting credentials or test logins, in files or in commit history. No phone number, home address, grades, documents or private photos. Add a .gitignore (node_modules, .env, *.log, temp files).
+3. docs/02_content_privacy.md: content inventory (table: item | kk | ru | en | source | owner); classification of every personal detail as public / private / omitted (phone, address, grades, ID documents, date of birth → omitted; NeuroDent code and clients → omitted); permissions (no other people are named; otherwise TODO(STUDENT)); risk assessment (oversharing, copyright, false claims, bias in generated text, account security: 2FA on GitHub and InfinityFree, no secrets in the repo); contact method.
+5. README.md (student, links, scope, how to run locally: `python3 -m http.server -d src 8000`, repository map) and AGENTS.md (scope, commands, conventions: structure, i18n keys, data-testid/data-section, commit style; acceptance criteria listing all AC IDs; rules: public repo without secrets, HTTPS only). LICENSES.md: table item / source / owner / license; for now own inline-SVG icons (own work) and system fonts; update as you go.
+| Account security | GitHub or InfinityFree account takeover, leaked FTP password | 2FA on GitHub and InfinityFree (TODO(STUDENT): confirm it is enabled); FTP credentials only in the hosting panel or a local password manager, never in the repository; `.gitignore` covers `.env` and logs |
+     ├── css/styles.css    design tokens (custom properties), mobile-first layout
+    ├── css/styles.css    design tokens (custom properties), mobile-first layout
+ - `grep -rniE "gmail|password|token|\+7[ 0-9(]{9,}"` → only rule text; `git log --format='%ae' | sort -u` → only the no-reply address.
+- `grep -rniE "gmail|password|token|\+7[ 0-9(]{9,}"` → only rule text; `git log --format='%ae' | sort -u` → only the no-reply address.
+## HTTPS, input validation, secrets, authentication, failure handling, backup
+- NeuroDent is a commercial secret: no repository links, code, client data or product screenshots.
+| NeuroDent: source code, repository, architecture details, client names or data, product screenshots | Omitted | Commercial secret and third-party data |
+- Never commit passwords, tokens, FTP/hosting credentials or test logins, in files or in history. `.env` and logs are ignored by `.gitignore`.
+NFR-05,NFR,,"Security: HTTPS only with an HTTP to HTTPS redirect, security headers (X-Content-Type-Options, Referrer-Policy, CSP without 'unsafe-inline' scripts), no secrets in the repository",high,2
+Planning stage for the TSIS #01 trilingual personal website. The prompt gave the student's personal data (the only allowed source of facts, with several fields still `<FILL>`), hard rules (honesty, public repo without secrets, HTTPS only, Conventional Commits, UTF-8), the exchange-logging format, the full assignment context and architecture. Tasks: create or verify the public GitHub repository; write the requirements baseline and requirements.csv, content and privacy review, design document with Mermaid/PlantUML diagrams, README, AGENTS and LICENSES, and the supervision checkpoint plan; commit step by step and push; record this exchange; list every TODO(STUDENT). No website code in this stage.
+| Project: NeuroDent (sole developer; modules from registration to CRM; Docker, tests, CI/CD) | planned | planned | planned | Student fact list; no code, links, client data or screenshots | Aliaidar Abilmansur (text); the product itself is a commercial secret and is not shown |
+Projects: NeuroDent — dental clinic management SaaS; I am the sole developer: built all modules from registration to CRM, plus Docker, tests and CI/CD. The code is a commercial secret: NO repository links or code, no client data, no screenshots of the product <confirm what may be shown>. Other public projects with links: <FILL or "none">
+| Public GitHub repository | No secrets, credentials, phone number, address, grades or documents in files or history |
+ - Public repository: no secrets or private data.
+- Public repository: no secrets or private data.
+| RK-05 | Secrets or hosting credentials get committed | Low | High | `.gitignore` for `.env` and logs; FTP credentials never stored in the repo; a secret scan before tagging v1.0 |
+# Secrets and local configuration: never commit
+| Secrets in the public repository | Tokens or credentials committed and kept in history | No secrets are needed by the site; secret scan of the full history before v1.0 |
+   SRC -->|manual upload: File Manager / FTPS| apache
+  SRC -->|manual upload: File Manager / FTPS| apache
+| `styles.css` design tokens (colours, spacing, type scale as custom properties) | Both pages, every section | Own work | See LICENSES.md |
+ * styles.css: the only stylesheet. Mobile first; design tokens as custom properties.
+ > This repository is public. Never commit passwords, tokens, test logins or private data.
+> This repository is public. Never commit passwords, tokens, test logins or private data.
