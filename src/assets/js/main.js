@@ -111,7 +111,7 @@
         fields.message.value.trim();
       var href = 'mailto:' + CONTACT_EMAIL +
         '?subject=' + encodeURIComponent(I18n.t('form.mail.subject')) +
-        '&body=' + encodeURIComponent(body);
+        '&body=' + encodeURIComponent(body.replace(/\r?\n/g, '\r\n')); // R-12: RFC 6068 line breaks
 
       showMessage(status, 'form.status.opening');
       window.location.href = href;
