@@ -99,7 +99,8 @@
       'projects.demo': 'Демо',
       'projects.more': 'Барлық ашық жобалар GitHub-та',
       'contact.links': 'Тікелей байланыс',
-      'form.required': 'Барлық өрістерді толтыру міндетті.'
+      'form.required': 'Барлық өрістерді толтыру міндетті.',
+      'contact.email': 'Пошта'
     },
 
     ru: {
@@ -191,7 +192,8 @@
       'projects.demo': 'Демо',
       'projects.more': 'Все публичные проекты на GitHub',
       'contact.links': 'Прямые контакты',
-      'form.required': 'Все поля обязательны для заполнения.'
+      'form.required': 'Все поля обязательны для заполнения.',
+      'contact.email': 'Почта'
     },
 
     en: {
@@ -283,7 +285,8 @@
       'projects.demo': 'Live demo',
       'projects.more': 'All public projects on GitHub',
       'contact.links': 'Direct contacts',
-      'form.required': 'All fields are required.'
+      'form.required': 'All fields are required.',
+      'contact.email': 'E-mail'
     }
   };
 
