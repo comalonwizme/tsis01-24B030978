@@ -1,0 +1,15 @@
+%% Sitemap of the personal website (src/)
+flowchart TD
+  root["/ (index.html)<br/>language buttons: KK · RU · EN"]
+  root --> intro["#intro<br/>data-section=intro"]
+  root --> edu["#education<br/>data-section=education"]
+  root --> subj["#subjects<br/>data-section=subjects"]
+  root --> act["#activities<br/>data-section=activities"]
+  root --> proj["#projects<br/>data-section=projects"]
+  root --> plans["#plans<br/>data-section=plans"]
+  root --> contact["#contact<br/>data-section=contact"]
+  root --> privacy["#privacy<br/>data-section=privacy"]
+  proj -. "external HTTPS links<br/>(public projects only)" .-> ext["GitHub / LinkedIn"]
+  contact -. "mailto:" .-> mail["Visitor's mail client"]
+  missing["Any unknown URL"] --> e404["404.html<br/>language buttons + link home"]
+  e404 --> root

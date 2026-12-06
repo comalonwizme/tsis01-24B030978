@@ -1,0 +1,36 @@
+@startsalt
+' Low-fidelity desktop wireframe (≥ 960 px), index.html
+{+
+  {  <b>Aliaidar Abilmansur | . | . | [KK] | [RU] | [EN] }
+  { Education | Subjects | Activities | Projects | Plans | Contact | Privacy }
+  ==
+  { <b>Intro (data-section=intro)
+    Name, role: software engineering student, KBTU
+    Two-sentence summary: what I build and what I look for }
+  --
+  {
+    { <b>Education
+      KBTU, programme, 2024–2028
+      Previous high school, city, year } |
+    { <b>Completed subjects
+      * Subject — one line
+      * Subject — one line
+      * ... (5–8) }
+  }
+  --
+  { <b>Activities | <b>Projects
+    Hobbies, achievements, extracurricular | NeuroDent card: role + stack (no links)
+    . | Public project cards: name, one line, [HTTPS link] }
+  --
+  { <b>Plans
+    Backend / full-stack / ML engineer role }
+  --
+  { <b>Contact
+    Name    | "               "
+    E-mail  | "               "
+    Message | "               "
+    [ Send (opens mail client) ] | GitHub · LinkedIn }
+  --
+  { <b>Privacy: only the language choice is stored in your browser }
+}
+@endsalt

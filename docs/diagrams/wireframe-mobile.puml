@@ -1,0 +1,40 @@
+@startsalt
+' Low-fidelity mobile wireframe (375 px), index.html — single column, no hamburger
+{+
+  { <b>A. Abilmansur }
+  { [KK] | [RU] | [EN] }
+  { Education · Subjects · Activities · Projects }
+  { Plans · Contact · Privacy }
+  ==
+  { <b>Intro
+    Name, role
+    Short summary }
+  --
+  { <b>Education
+    KBTU, programme
+    Previous high school }
+  --
+  { <b>Subjects
+    * Subject — one line
+    * ... }
+  --
+  { <b>Activities }
+  --
+  { <b>Projects
+    NeuroDent card
+    Public project card }
+  --
+  { <b>Plans }
+  --
+  { <b>Contact
+    Name
+    "                 "
+    E-mail
+    "                 "
+    Message
+    "                 "
+    [ Send ] }
+  --
+  { <b>Privacy }
+}
+@endsalt

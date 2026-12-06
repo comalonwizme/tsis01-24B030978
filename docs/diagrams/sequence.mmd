@@ -1,0 +1,25 @@
+%% Visitor switches the language (FR-01, FR-02)
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (index.html)
+  participant I as i18n.js
+  participant S as localStorage
+  participant D as DOM
+
+  V->>B: open page (optional ?lang=)
+  B->>I: DOMContentLoaded → init()
+  I->>I: read ?lang= parameter
+  alt no valid ?lang=
+    I->>S: getItem("lang") (try/catch)
+    S-->>I: "ru" | null | error
+    alt nothing stored
+      I->>B: navigator.language
+      B-->>I: e.g. "kk-KZ" → "kk", otherwise "en"
+    end
+  end
+  I->>D: apply(lang): html lang, title, meta description,<br/>data-i18n text, data-i18n-attr (alt, aria-label, placeholder),<br/>aria-pressed on buttons
+  V->>B: click button data-testid="lang-kk"
+  B->>I: setLanguage("kk")
+  I->>D: apply("kk")
+  I->>S: setItem("lang", "kk") (try/catch, ignored if blocked)
+  D-->>V: page shown in Kazakh, scroll position kept
