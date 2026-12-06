@@ -10,11 +10,11 @@ reqs = list(csv.DictReader(open("docs/requirements.csv", encoding="utf-8")))
 tests = list(csv.DictReader(open("docs/tests.csv", encoding="utf-8")))
 parent = {r["id"]: r["parent"] for r in reqs}
 
-lines = ["| AC | User story | FR | Tests | Results | Status |", "| --- | --- | --- | --- | --- | --- |"]
+lines = ["| AC | User story | FR | Tests (in run order) | Results | Current status (latest test) |", "| --- | --- | --- | --- | --- | --- |"]
 for ac in (r for r in reqs if r["type"] == "AC"):
     ts = [t for t in tests if t["ac_id"] == ac["id"]]
     results = [t["result"] for t in ts]
-    status = "not tested" if not ts else ("PASS" if all(x == "PASS" for x in results) else "FAIL")
+    status = "not tested" if not ts else results[-1]  # re-tests are appended after the original row
     us = ac["parent"]
     lines.append(f"| {ac['id']} | {us} | {parent.get(us, '')} | {', '.join(t['test_id'] for t in ts)} | "
                  f"{', '.join(results)} | {status} |")

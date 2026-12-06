@@ -7,8 +7,8 @@ Test cases with real results are in [tests.csv](tests.csv). All results below co
 Tool: [`docs/evidence/scripts/check_site.py`](evidence/scripts/check_site.py) (Python + Playwright). It takes the base URL as an argument, so the same script runs against the local server and the deployed HTTPS site.
 
 ```bash
-# 1. serve the site
-python3 -m http.server -d src 8000
+# 1. serve the site (serve.py applies the same 404 rule as .htaccess; plain http.server does not)
+python3 docs/evidence/scripts/serve.py 8000
 # 2. in another shell (Playwright installed: pip install playwright && python -m playwright install chromium firefox)
 python docs/evidence/scripts/check_site.py BASE_URL --browsers chromium
 python docs/evidence/scripts/check_site.py BASE_URL --browsers firefox
@@ -51,33 +51,39 @@ Other automated checks:
 
 Browsers: Chromium 159.0.8154.6 and Firefox 159.0 (Playwright builds). WebKit was **not tested**: `playwright install webkit` stopped because the host is missing WebKit's system libraries (`libicu74`, `libxml2`), which Playwright only provides for Ubuntu/Debian. A test on a real Safari/iOS device is part of the manual checklist below.
 
-Run results (local server, 2026-12-06): Chromium 17 of 21 check groups pass, Firefox 18 of 21. Failing groups: C17 and C13 (missing student facts and public e-mail), C10 (the local server ignores `.htaccess`), C09 (Chromium only).
+Run results (local server, 2026-12-06):
+
+| Run | Evidence | Chromium | Firefox | Failing groups |
+| --- | --- | --- | --- | --- |
+| 1. Testing stage | `docs/evidence/tests/` | 17/21 | 18/21 | C09 (Chromium only), C10, C13, C17 |
+| 2. After content update (exchange 08) | `docs/evidence/tests/run-2-content/` | 18/21 | not run | C09, C10, C17 |
+| 3. After debugging fixes | `docs/evidence/tests/run-3-debugging/` | 20/21 | 20/21 | C17 (previous high school not provided) |
 
 ## Traceability (AC → test → result)
 
 Generated from `requirements.csv` and `tests.csv` by `docs/evidence/scripts/traceability.py`; do not edit by hand.
 
 <!-- traceability:start -->
-| AC | User story | FR | Tests | Results | Status |
+| AC | User story | FR | Tests (in run order) | Results | Current status (latest test) |
 | --- | --- | --- | --- | --- | --- |
 | AC-01 | US-01 | FR-01 | T-01 | PASS | PASS |
 | AC-02 | US-01 | FR-01 | T-02 | PASS | PASS |
 | AC-03 | US-02 | FR-02 | T-03 | PASS | PASS |
 | AC-04 | US-02 | FR-02 | T-04 | PASS | PASS |
 | AC-05 | US-03 | FR-11 | T-05 | PASS | PASS |
-| AC-06 | US-03 | FR-11 | T-06 | PASS | PASS |
+| AC-06 | US-03 | FR-11 | T-06, T-29 | PASS, PASS | PASS |
 | AC-07 | US-04 | FR-04 | T-07 | FAIL | FAIL |
-| AC-08 | US-04 | FR-04 | T-08 | FAIL | FAIL |
+| AC-08 | US-04 | FR-04 | T-08, T-24 | FAIL, PASS | PASS |
 | AC-09 | US-05 | FR-07 | T-09 | PASS | PASS |
 | AC-10 | US-05 | FR-07 | T-10 | PASS | PASS |
 | AC-11 | US-06 | FR-09 | T-11 | PASS | PASS |
-| AC-12 | US-06 | FR-09 | T-12 | FAIL | FAIL |
-| AC-13 | US-07 | FR-12 | T-13, T-14 | PASS, FAIL | FAIL |
+| AC-12 | US-06 | FR-09 | T-12, T-25 | FAIL, PASS | PASS |
+| AC-13 | US-07 | FR-12 | T-13, T-14, T-26 | PASS, FAIL, PASS | PASS |
 | AC-14 | US-08 | FR-10 | T-15 | PASS | PASS |
 | AC-15 | US-09 | FR-11 | T-16 | PASS | PASS |
 
-Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS).
-Totals: 23 tests, 17 PASS, 6 FAIL.
+Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS).
+Totals: 29 tests, 23 PASS, 6 FAIL.
 <!-- traceability:end -->
 
 ## Manual user testing
@@ -105,14 +111,15 @@ Issues found here go to `tests.csv` with category `manual` and to the defect tab
 
 ## Defects and corrections
 
-Filled during debugging (exchange 04). Failing tests at the end of the testing stage:
+Every FAIL from the testing stage was analysed (root cause first), fixed with its own commit and re-tested; the original rows in `tests.csv` keep their FAIL result, with the fix column filled and a re-test row added. The 375 px screenshots in kk, ru and en were also inspected, and an element-by-element overflow scan was run (T-29): no overflow or clipping was found, so no layout defect was recorded. axe-core reported 0 violations in every run, so there was no accessibility defect to fix.
 
-| Defect | Test(s) | Description | Status |
-| --- | --- | --- | --- |
-| D-01 | T-07, T-08 | Education lacks the previous high school; subjects list is empty | Open: waiting for student facts |
-| D-02 | T-12 | Contact form cannot open a mail client: no public e-mail configured | Open: waiting for student decision |
-| D-03 | T-14 | Missing path on the local server shows the server's default page instead of 404.html | Open: to analyse in exchange 04 |
-| D-04 | T-18, T-20 | Chromium logs a console error during the missing-path check | Open: to analyse in exchange 04 |
+| Defect | test_id | Root cause | Fix | Commit |
+| --- | --- | --- | --- | --- |
+| D-01a | T-07 | Content missing: the previous high school was not provided (programme and faculty were later provided) | Programme and faculty added; the school still has to come from the student | 717bf34 (partial); open: TODO(STUDENT) |
+| D-01b | T-08 → T-24 | Content missing: no subjects were provided at implementation time | 8 subjects from the student's list, with one-line descriptions in kk/ru/en | 717bf34 |
+| D-02 | T-12 → T-25 | `CONTACT_EMAIL` was empty because no public e-mail had been approved | Student approved aliaidarmm0@gmail.com; set as the mailto target | 717bf34 |
+| D-03 | T-14 → T-26 | Test environment: Python `http.server` does not read `.htaccess`, so `ErrorDocument 404 /404.html` was never applied locally | `docs/evidence/scripts/serve.py` serves `404.html` with status 404 for missing paths, mirroring production; the Apache rule itself is checked after deployment | 999d53b |
+| D-04 | T-18, T-20 → T-27, T-28 | Test defect: the deliberate missing-path request makes Chromium log "Failed to load resource … 404"; `check_site.py` kept that message in the page's error list and reported it under the next check | The expected 404 message is ignored only for that request; any other console error still fails C09 | e8cd73d |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
