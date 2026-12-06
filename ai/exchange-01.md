@@ -97,7 +97,7 @@ Finish your reply with the full list of TODO(STUDENT) items.
 
 Planning stage is done. The public repo exists, and the planning docs are committed and pushed. There is no website code yet, as the prompt asked.
 
-**Repo:** https://github.com/comalonwizme/tsis01-24B030978 (public, branch `main`), 8 commits.
+**Repo:** https://github.com/comalonwizme/tsis01-24B030978 (public, branch `main`); all commits are pushed.
 
 **What's in it now**
 - `docs/01_requirements.md`: audience, goals, scope, constraints, 9 risks with mitigations, exclusions, a 14-item backlog over 2 iterations.
@@ -129,7 +129,9 @@ Planning stage is done. The public repo exists, and the planning docs are commit
 11. Wrote docs/08_checkpoints.md; commit 344e72d.
 12. Filled student_id, full_name, repo_url, vibe_platform in submission.json and the repository line in submission/02_Source.txt; commit e22ccfe.
 13. `git push origin main`: branch in sync with origin/main. Scanned for gmail/password/token/phone patterns: only rule text matched; the only commit author e-mail is the no-reply address.
-14. Wrote ai/exchange-01.md (this record), committed it as "docs(ai): record exchange 01 (planning)" and pushed.
+14. Wrote ai/exchange-01.md (this record), committed it as "docs(ai): record exchange 01 (planning)" (5a79c52) and pushed.
+15. A grep found insecure-URL strings in my own notes in this record; I reworded them (only the 2 verbatim prompt lines remain), committed "docs(ai): reword exchange 01 notes on insecure-URL strings" and pushed.
+16. Updated this response to match the final history, committed "docs(ai): finalize exchange 01 record" and pushed.
 
 **TODO(STUDENT): what I need from you**
 
