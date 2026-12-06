@@ -1,1 +1,45 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language between Kazakh, Russian and English on every main page with always-visible buttons (lang-kk, lang-ru, lang-en)",high,1
+FR-02,FR,,"Site resolves the language in the order ?lang= parameter, saved preference in localStorage, browser language, default English, and remembers the visitor's choice",high,1
+FR-03,FR,,"Home page shows an introduction (name, role, one-paragraph summary) next to the language selector",high,1
+FR-04,FR,,"Education section shows KBTU, the study programme and year, and the previous high school",high,1
+FR-05,FR,,Subjects section lists 5 to 8 completed subjects with an accurate one-line description each,high,1
+FR-06,FR,,"Activities section shows hobbies, achievements and extracurricular activities (or states ""none"" where nothing applies)",medium,1
+FR-07,FR,,"Projects section presents NeuroDent (role and technology stack only) and public projects with safe HTTPS links",high,1
+FR-08,FR,,Plans section describes future study and career plans,medium,1
+FR-09,FR,,"Contact section offers a backend-free form with client-side validation in three languages that opens a mailto: message, or professional links if no public e-mail is given",high,2
+FR-10,FR,,Privacy section states what data the site stores (only the language preference in the visitor's browser) and what it never collects,high,1
+FR-11,FR,,Navigation menu links to every content section and stays usable on mobile without a hamburger menu,high,1
+FR-12,FR,,Unknown URLs show a trilingual 404 page with the same language buttons and a link back to the home page,medium,2
+NFR-01,NFR,,"Responsiveness: layout works from 320 px to 1920 px wide, mobile first, with no horizontal scrolling at 375 px",high,1
+NFR-02,NFR,,"Usability: language switching takes one click from any main page, keeps the scroll position, and uses consistent terminology across kk, ru and en",medium,2
+NFR-03,NFR,,"Accessibility: WCAG 2.1 AA contrast, skip link, visible focus, landmarks, translated alt and aria-label texts, aria-pressed on the active language, prefers-reduced-motion respected",high,2
+NFR-04,NFR,,"Privacy: no phone number, address, date of birth, grades or documents; no cookies, analytics or trackers; localStorage holds only the language code",high,1
+NFR-05,NFR,,"Security: HTTPS only with an HTTP to HTTPS redirect, security headers (X-Content-Type-Options, Referrer-Policy, CSP without 'unsafe-inline' scripts), no secrets in the repository",high,2
+NFR-06,NFR,,"Performance: no frameworks, web fonts or third-party requests; HTML, CSS and JS together under 100 KB uncompressed",medium,1
+NFR-07,NFR,,"Maintainability: content strings live only in i18n.js, one CSS file with custom properties, no build step or npm dependencies in src/, documented in README.md and AGENTS.md",medium,1
+NFR-08,NFR,,"Compatibility: site works in current Chrome, Firefox and a mobile browser, and degrades to readable English content if JavaScript fails",medium,2
+US-01,US,FR-01,"As a Kazakh-speaking visitor, I want to switch the site to Kazakh so that I can read everything in my language",high,1
+US-02,US,FR-02,"As a returning visitor, I want the site to remember my language so that I do not have to choose it again",high,1
+US-03,US,FR-11,"As a recruiter on a phone, I want to jump straight to projects and contacts so that I can evaluate the student quickly",high,1
+US-04,US,FR-04,"As a teacher, I want to see the student's education and completed subjects so that I can understand their background",high,1
+US-05,US,FR-07,"As a recruiter, I want to see evidence of skills without confidential client data so that I can trust the claims",high,1
+US-06,US,FR-09,"As a visitor, I want to contact the student without seeing private data so that I can make a professional enquiry",high,2
+US-07,US,FR-12,"As a visitor who followed a broken link, I want a helpful error page in my language so that I can get back to the site",medium,2
+US-08,US,FR-10,"As a privacy-conscious visitor, I want to know what the site stores so that I can decide whether to use it",medium,1
+US-09,US,FR-11,"As a keyboard or screen reader user, I want to navigate all sections without a mouse so that the site is usable for me",high,2
+AC-01,AC,US-01,"Given the home page in any language, When I press the KK button, Then all visible text, the title and the meta description are in Kazakh and <html lang> is ""kk""",high,1
+AC-02,AC,US-01,"Given the home page, When I press RU and then EN, Then <html lang> becomes ""ru"" and then ""en"" and only the active button has aria-pressed=""true""",high,1
+AC-03,AC,US-02,"Given I selected RU earlier, When I reload or reopen the home page, Then it opens in Russian",high,1
+AC-04,AC,US-02,"Given a saved preference of EN, When I open a link ending in ?lang=kk, Then the page opens in Kazakh",medium,1
+AC-05,AC,US-03,"Given the home page, When I click ""Projects"" in the navigation, Then the page scrolls to the projects section",high,1
+AC-06,AC,US-03,"Given a 375 px wide screen, When I open the home page, Then the navigation and all three language buttons are visible and there is no horizontal scrolling",high,1
+AC-07,AC,US-04,"Given the home page, When I read the education section, Then I see KBTU, the programme and the previous high school in the selected language",high,1
+AC-08,AC,US-04,"Given the subjects section, When I read it, Then every listed subject (5 to 8) has a one-line description in the selected language",high,1
+AC-09,AC,US-05,"Given the projects section, When I read the NeuroDent card, Then it shows my role and stack and contains no repository link, code, client data or product screenshot",high,1
+AC-10,AC,US-05,"Given any link or asset on the site, When I check it, Then it uses https:// (or a relative path) and does not return an error",high,2
+AC-11,AC,US-06,"Given the contact form with an empty field or an invalid e-mail, When I press Send, Then a validation message appears in the current language and no mail client opens",high,2
+AC-12,AC,US-06,"Given a correctly filled contact form, When I press Send, Then my mail client opens a pre-filled message to the public e-mail and nothing is stored by the site",high,2
+AC-13,AC,US-07,"Given the deployed site, When I open a URL that does not exist, Then the 404 page appears with working language buttons and a link to the home page",medium,2
+AC-14,AC,US-08,"Given the privacy section, When I read it in any language, Then it says that only the language preference is stored in my browser and that no cookies or analytics are used",medium,1
+AC-15,AC,US-09,"Given the home page loaded with keyboard only, When I press Tab, Then a skip link appears first and every interactive element shows a visible focus outline",high,2
