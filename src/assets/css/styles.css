@@ -85,6 +85,9 @@ body {
 
 img { max-width: 100%; height: auto; }
 
+/* R-03: author display rules (e.g. .form { display: grid }) must not override the hidden attribute */
+[hidden] { display: none !important; }
+
 a { color: var(--accent); text-underline-offset: 0.18em; }
 a:hover { text-decoration-thickness: 2px; }
 
