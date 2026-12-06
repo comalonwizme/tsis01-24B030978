@@ -45,7 +45,7 @@ Output: `docs/evidence/tests/results-<browser>.json` (every check with details),
 
 Other automated checks:
 
-- i18n key parity (same 61 keys in kk/ru/en; every key used in HTML exists): Node check, recorded in [ai/exchange-02.md](../ai/exchange-02.md).
+- i18n key parity: [`docs/evidence/scripts/check_i18n.py`](evidence/scripts/check_i18n.py) (since exchange 05; missing / empty / undefined keys are errors, unused or untranslated keys are warnings). Run: `python3 docs/evidence/scripts/check_i18n.py`. Earlier runs used a Node one-off check (exchanges 02 and 08).
 - Secret scan of the full git history: `git log -p | grep -iE "password|token|secret|ftp"` → [security-git-history.txt](evidence/tests/security-git-history.txt) (T-22).
 - Insecure URL scan of `src/` and of added lines in history → [security-insecure-urls.txt](evidence/tests/security-insecure-urls.txt) (T-23).
 
@@ -58,6 +58,7 @@ Run results (local server, 2026-12-06):
 | 1. Testing stage | `docs/evidence/tests/` | 17/21 | 18/21 | C09 (Chromium only), C10, C13, C17 |
 | 2. After content update (exchange 08) | `docs/evidence/tests/run-2-content/` | 18/21 | not run | C09, C10, C17 |
 | 3. After debugging fixes | `docs/evidence/tests/run-3-debugging/` | 20/21 | 20/21 | C17 (previous high school not provided) |
+| 4. After refactoring (exchange 05) | `docs/evidence/tests/run-4-refactoring/` | 20/21 | 20/21 | C17 (unchanged; behaviour preserved). `check_i18n.py`: OK, 89 keys per language, 1 expected warning |
 
 ## Traceability (AC → test → result)
 
