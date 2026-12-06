@@ -36,6 +36,8 @@
 
   function initContactForm(form) {
     if (!form) return;
+    // R-03: the form ships hidden so it can never submit a GET with the visitor's data without JS.
+    form.hidden = false;
 
     var EMAIL_RE = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[^\s@.]{2,}$/;
     // Keep the max values in step with the maxlength attributes in index.html.

@@ -168,7 +168,8 @@
     <section id="contact" data-section="contact" aria-labelledby="contact-title">
       <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
       <p data-i18n="contact.intro">Write to me with this form (it opens your own e-mail app with the message ready; the site stores nothing) or use the links below.</p>
-      <form id="contact-form" class="form" novalidate>
+      <noscript><p>JavaScript is turned off, so the form is hidden. Please write to the e-mail address below.</p></noscript>
+      <form id="contact-form" class="form" novalidate hidden>
         <div class="field">
           <label for="cf-name" data-i18n="form.name">Your name</label>
           <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="cf-name-error">
