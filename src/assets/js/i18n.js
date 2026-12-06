@@ -19,7 +19,7 @@
       'nav.label': 'Сайт бөлімдері',
       'nav.education': 'Білім',
       'nav.subjects': 'Пәндер',
-      'nav.activities': 'Қызығушылықтар',
+      'nav.activities': 'Жетістіктер',
       'nav.projects': 'Жобалар',
       'nav.plans': 'Жоспарлар',
       'nav.contact': 'Байланыс',
@@ -38,7 +38,7 @@
       'edu.kbtu.degree': 'Бакалавриат, 3-курс',
       'edu.kbtu.programme': 'Білім беру бағдарламасы: Есептеу техникасы және бағдарламалық қамтамасыз ету',
       'subjects.title': 'Оқып шыққан пәндер',
-      'activities.title': 'Қызығушылықтар',
+      'activities.title': 'Қызығушылықтар мен жетістіктер',
       'projects.title': 'Жобалар',
       'projects.neurodent.meta': 'Стоматологиялық клиниканы басқаруға арналған SaaS · жалғыз әзірлеуші',
       'projects.neurodent.body': 'Тіркеуден бастап CRM-ге дейінгі барлық модульдерді жасап, Docker, автоматты тесттер мен CI/CD-ны баптадым.',
@@ -102,7 +102,13 @@
       'form.required': 'Барлық өрістерді толтыру міндетті.',
       'contact.email': 'Пошта',
       'edu.school.name': '№ 178 мамандандырылған лицей',
-      'edu.school.meta': 'Алматы · 2024 жылы бітірдім'
+      'edu.school.meta': 'Алматы · 2024 жылы бітірдім',
+      'activities.interests.title': 'Қызығушылықтар',
+      'activities.achievements.title': 'Жетістіктер',
+      'activities.achievements.olympiad': 'Информатикадан облыстық олимпиада: III орын (2024)',
+      'activities.achievements.icpc': 'ICPC ширек финалы: ҚБТУ командалары арасында 7-орын',
+      'activities.extra.title': 'Сабақтан тыс қызмет',
+      'activities.extra.alatau': 'Alatau Hub инкубациялық бағдарламасы: стартаппен финалист'
     },
 
     ru: {
@@ -114,7 +120,7 @@
       'nav.label': 'Разделы сайта',
       'nav.education': 'Образование',
       'nav.subjects': 'Дисциплины',
-      'nav.activities': 'Интересы',
+      'nav.activities': 'Достижения',
       'nav.projects': 'Проекты',
       'nav.plans': 'Планы',
       'nav.contact': 'Контакты',
@@ -133,7 +139,7 @@
       'edu.kbtu.degree': 'Бакалавриат, 3 курс',
       'edu.kbtu.programme': 'Образовательная программа: Вычислительная техника и программное обеспечение',
       'subjects.title': 'Пройденные дисциплины',
-      'activities.title': 'Интересы',
+      'activities.title': 'Интересы и достижения',
       'projects.title': 'Проекты',
       'projects.neurodent.meta': 'SaaS для управления стоматологической клиникой · единственный разработчик',
       'projects.neurodent.body': 'Создал все модули, от регистрации до CRM, и настроил Docker, автотесты и CI/CD.',
@@ -197,7 +203,13 @@
       'form.required': 'Все поля обязательны для заполнения.',
       'contact.email': 'Почта',
       'edu.school.name': 'Специализированный лицей № 178',
-      'edu.school.meta': 'Алматы · окончил в 2024 году'
+      'edu.school.meta': 'Алматы · окончил в 2024 году',
+      'activities.interests.title': 'Интересы',
+      'activities.achievements.title': 'Достижения',
+      'activities.achievements.olympiad': 'Областная олимпиада по информатике: 3-е место (2024)',
+      'activities.achievements.icpc': 'Четвертьфинал ICPC: 7-е место среди команд КБТУ',
+      'activities.extra.title': 'Внеучебная деятельность',
+      'activities.extra.alatau': 'Инкубационная программа Alatau Hub: финалист со стартапом'
     },
 
     en: {
@@ -209,7 +221,7 @@
       'nav.label': 'Sections',
       'nav.education': 'Education',
       'nav.subjects': 'Subjects',
-      'nav.activities': 'Interests',
+      'nav.activities': 'Achievements',
       'nav.projects': 'Projects',
       'nav.plans': 'Plans',
       'nav.contact': 'Contact',
@@ -228,7 +240,7 @@
       'edu.kbtu.degree': 'Bachelor\'s degree, 3rd year',
       'edu.kbtu.programme': 'Programme: Computer Systems and Software',
       'subjects.title': 'Completed subjects',
-      'activities.title': 'Interests',
+      'activities.title': 'Interests and achievements',
       'projects.title': 'Projects',
       'projects.neurodent.meta': 'Dental clinic management SaaS · sole developer',
       'projects.neurodent.body': 'I built all modules, from registration to CRM, and set up Docker, automated tests and CI/CD.',
@@ -292,7 +304,13 @@
       'form.required': 'All fields are required.',
       'contact.email': 'E-mail',
       'edu.school.name': 'Specialized Lyceum No. 178',
-      'edu.school.meta': 'Almaty · graduated in 2024'
+      'edu.school.meta': 'Almaty · graduated in 2024',
+      'activities.interests.title': 'Interests',
+      'activities.achievements.title': 'Achievements',
+      'activities.achievements.olympiad': 'Regional Olympiad in Informatics: 3rd place (2024)',
+      'activities.achievements.icpc': 'ICPC quarterfinal: 7th place among KBTU teams',
+      'activities.extra.title': 'Extracurricular activities',
+      'activities.extra.alatau': 'Alatau Hub incubation programme: finalist with a startup'
     }
   };
 
