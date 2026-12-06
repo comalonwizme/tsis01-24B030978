@@ -1,2 +1,2 @@
 Repository: https://github.com/comalonwizme/tsis01-24B030978
-Vibe platform project: https://
+Vibe platform project: https://github.com/comalonwizme/tsis01-24B030978 (Claude Code runs locally and has no hosted project page; the repository holds the full AI exchange log in ai/)
