@@ -38,7 +38,7 @@ Structure:
 
 i18n:
 - All user-visible strings live in `src/assets/js/i18n.js` as `{ kk: {...}, ru: {...}, en: {...} }` with the same keys in every language.
-- Keys are dot-separated, lower case, grouped by section: `meta.title`, `meta.description`, `nav.education`, `intro.lead`, `edu.title`, `form.error.email`, `notfound.back`.
+- Keys are dot-separated; the first segment is the section (`meta`, `nav`, `intro`, `edu`, `subjects`, `projects`, `form`, `privacy`, `notfound`, …); later segments are lower camelCase when they need two words (`intro.ctaProjects`, `form.error.emailRequired`, `notfound.metaTitle`). New keys go into the block of their section; `check_i18n.py` must stay green.
 - Text: `data-i18n="key"`. Attributes: `data-i18n-attr="alt:key;aria-label:key2"`. Insert with `textContent`/`setAttribute`, never `innerHTML`.
 - The HTML keeps English as default content so the page is readable without JavaScript.
 - Language order: `?lang=` → `localStorage` (`lang`, wrapped in try/catch) → `navigator.language` → `en`.
