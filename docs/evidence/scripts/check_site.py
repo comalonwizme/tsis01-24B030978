@@ -343,9 +343,12 @@ def run(base, browser_name, browser, out, use_axe):
     # ---------- C20: graceful failure ----------
     ctx, page = new_page(browser, java_script_enabled=False)
     page.goto(base, wait_until="load")
-    text = page.locator("[data-section=education] h2").inner_text()
-    lang_attr = page.locator("html").get_attribute("lang")
-    r.add("C20", text.strip() == "Education" and lang_attr == "en", f"JS disabled: education heading={text!r} html lang={lang_attr}")
+    try:
+        text = page.locator("[data-section=education] h2").inner_text(timeout=10000)
+        lang_attr = page.locator("html").get_attribute("lang")
+        r.add("C20", text.strip() == "Education" and lang_attr == "en", f"JS disabled: education heading={text!r} html lang={lang_attr}")
+    except Exception:  # e.g. a hosting anti-bot page that needs JavaScript never shows the content
+        r.add("C20", False, f"JS disabled: page content not reached (url={page.url}, title={page.title()!r})")
     ctx.close()
     ctx, page = new_page(browser)
     page.add_init_script("""Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } });""")
