@@ -9,7 +9,7 @@ A personal website in Kazakh, Russian and English, built through a documented AI
 | Name | Aliaidar Abilmansur |
 | Student ID | 24B030978 |
 | University | Kazakh-British Technical University (KBTU), Almaty |
-| Programme | ВТиПО, 3rd year bachelor's student (2024–2028) |
+| Programme | Computer Systems and Software (ВТиПО), Information Technologies; 3rd-year bachelor's student (2024–2028) |
 | Vibe-coding platform | Claude Code (Anthropic), model Claude Opus 5.5 (`claude-opus-5-5`) |
 
 ## Links
@@ -17,7 +17,7 @@ A personal website in Kazakh, Russian and English, built through a documented AI
 | What | URL |
 | --- | --- |
 | Repository | https://github.com/comalonwizme/tsis01-24B030978 |
-| Live site (InfinityFree, HTTPS) | TODO(STUDENT): https:// subdomain once created |
+| Live site (HTTPS) | TODO(STUDENT): confirm the subdomain; `abilmansur-tsis.freehosting.dev` did not answer over HTTPS on 2026-12-06 |
 | Release | tag `v1.0` (created at launch) |
 
 ## Scope

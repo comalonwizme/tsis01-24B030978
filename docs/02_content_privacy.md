@@ -13,24 +13,24 @@ All text strings live in `src/assets/js/i18n.js` under the same key in `kk`, `ru
 | Navigation labels, language buttons, skip link | planned | planned | planned | Written for the site | Aliaidar Abilmansur |
 | Intro: name, "3rd-year software engineering student at KBTU", short summary | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
 | Education: KBTU, Almaty, 2024–2028 | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
-| Education: official programme name (ВТиПО) | blocked | blocked | blocked | TODO(STUDENT): official name in kk/ru/en | Aliaidar Abilmansur |
+| Education: faculty (Information Technologies) and programme (Computer Systems and Software; ru/kk forms of ВТиПО) | done | done | done | Student message, exchange 08 | Aliaidar Abilmansur |
 | Education: previous high school (name, city, year) | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
-| Completed subjects (5–8, one line each) | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
+| Completed subjects (8, one line each) | done | done | done | Subject names from the student (exchange 08); one-line descriptions written by the agent, to be reviewed by the student | Aliaidar Abilmansur |
 | Technical skills: C++, Go, Python, TypeScript, Docker, automated tests, CI/CD | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
 | Project: NeuroDent (sole developer; modules from registration to CRM; Docker, tests, CI/CD) | planned | planned | planned | Student fact list; no code, links, client data or screenshots | Aliaidar Abilmansur (text); the product itself is a commercial secret and is not shown |
-| Other public projects with links | blocked | blocked | blocked | TODO(STUDENT) or "none" | Aliaidar Abilmansur |
+| Other public projects: Volunteer.kz, Smart Campus Room Checker, Reinforcement Learning: Minecraft (HTTPS links to public GitHub repositories) | done | done | done | Student's public GitHub repositories (README files) | Aliaidar Abilmansur |
 | Achievements | blocked | blocked | blocked | TODO(STUDENT); "none" if none | Aliaidar Abilmansur |
 | Extracurricular activities | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
-| Hobbies and interests | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
+| Interests (algorithms, how computers work, threads and concurrency, hardware and software) | done | done | done | Student message, exchange 08 | Aliaidar Abilmansur |
 | Languages spoken: Kazakh, Russian, English (B2) | planned | planned | planned | Student fact list (to be confirmed) | Aliaidar Abilmansur |
-| Future plans: software engineer role (backend / full-stack / ML) | planned | planned | planned | Student fact list; details TODO(STUDENT) | Aliaidar Abilmansur |
+| Future plans: growth as an engineer (hardware to OS, multithreading, algorithms); software engineer role (backend / full-stack / ML) | done | done | done | Student fact list; wording drafted by the agent at the student's request (exchange 08) | Aliaidar Abilmansur |
 | Contact form labels, placeholders, button, validation messages | planned | planned | planned | Written for the site | Aliaidar Abilmansur |
-| Public contacts (e-mail, GitHub, LinkedIn, Telegram) | blocked | blocked | blocked | TODO(STUDENT): only contacts the student agrees to publish | Aliaidar Abilmansur |
+| Public contacts: e-mail aliaidarmm0@gmail.com, GitHub comalonwizme, Telegram @wonsoor | done | done | done | Approved by the student for publication (exchange 08) | Aliaidar Abilmansur |
 | Privacy statement | planned | planned | planned | Written for the site from this document | Aliaidar Abilmansur |
 | 404 page text | planned | planned | planned | Written for the site | Aliaidar Abilmansur |
 | Icons (language, links, contact) | n/a | n/a | n/a | Own inline SVG drawn for this site | Aliaidar Abilmansur |
 | Favicon | n/a | n/a | n/a | Own SVG (initials) | Aliaidar Abilmansur |
-| Photo of the student | blocked | blocked | blocked | TODO(STUDENT): "none" or own photo; alt text in kk/ru/en if used | Aliaidar Abilmansur |
+| Photo of the student (`src/assets/img/aliaidar-abilmansur.jpg`, 360×360, metadata stripped) | alt done | alt done | alt done | Student's own photo, provided by the student (exchange 08) | Aliaidar Abilmansur |
 | Fonts | n/a | n/a | n/a | System font stack of the visitor's device; no font files shipped | Device vendors (not redistributed) |
 
 ## Public / private / omitted
@@ -51,13 +51,13 @@ All text strings live in `src/assets/js/i18n.js` under the same key in `kk`, `ru
 | Skills and languages | Public | Core content |
 | NeuroDent: role and technology stack | Public | Evidence of skills |
 | NeuroDent: source code, repository, architecture details, client names or data, product screenshots | Omitted | Commercial secret and third-party data |
-| Professional e-mail, GitHub, LinkedIn, Telegram username | Public only if the student lists it (TODO(STUDENT)) | Contact method |
+| E-mail aliaidarmm0@gmail.com, GitHub comalonwizme, Telegram @wonsoor | Public (approved by the student) | Contact method; LinkedIn not provided, so not shown |
 | Personal e-mail used for git commits | Omitted (commits use the GitHub no-reply address) | Avoids publishing an address the student did not approve |
 | Phone number | Omitted | Course rule |
 | Home address | Omitted | Course rule |
 | Date of birth, age | Omitted | Not needed; identity-theft risk |
 | ID documents, certificates scans | Omitted | Course rule |
-| Photo of the student | TODO(STUDENT): public only if the student provides their own photo | Optional |
+| Photo of the student | Public (own photo provided by the student; EXIF/metadata stripped) | Personal site; no location data |
 | Family, teammates, clients (any other person) | Omitted | No other people are named on the site |
 | Hosting and GitHub credentials | Omitted (never stored in the repository) | Security |
 
@@ -86,4 +86,4 @@ A backend-free contact form: the visitor enters name, e-mail and message; the pa
 
 If the student does not provide a public e-mail, the form is replaced by professional links (GitHub, LinkedIn, Telegram username: whichever the student approves).
 
-TODO(STUDENT): list the public contacts you agree to publish.
+Published contacts (approved by the student): e-mail aliaidarmm0@gmail.com (also the mailto: target of the form), GitHub https://github.com/comalonwizme, Telegram https://t.me/wonsoor.
