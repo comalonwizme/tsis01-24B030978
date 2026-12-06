@@ -59,6 +59,7 @@ Run results (local server, 2026-12-06):
 | 2. After content update (exchange 08) | `docs/evidence/tests/run-2-content/` | 18/21 | not run | C09, C10, C17 |
 | 3. After debugging fixes | `docs/evidence/tests/run-3-debugging/` | 20/21 | 20/21 | C17 (previous high school not provided) |
 | 4. After refactoring (exchange 05) | `docs/evidence/tests/run-4-refactoring/` | 20/21 | 20/21 | C17 (unchanged; behaviour preserved). `check_i18n.py`: OK, 89 keys per language, 1 expected warning |
+| 5. After review fixes (exchange 06) | `docs/evidence/tests/run-5-review/` | 20/21 | 20/21 | C17 (unchanged); no-JS form hidden (T-30); 0 axe violations |
 
 ## Traceability (AC → test → result)
 
