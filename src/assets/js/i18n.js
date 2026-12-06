@@ -100,7 +100,9 @@
       'projects.more': 'Барлық ашық жобалар GitHub-та',
       'contact.links': 'Тікелей байланыс',
       'form.required': 'Барлық өрістерді толтыру міндетті.',
-      'contact.email': 'Пошта'
+      'contact.email': 'Пошта',
+      'edu.school.name': '№ 178 мамандандырылған лицей',
+      'edu.school.meta': 'Алматы · 2024 жылы бітірдім'
     },
 
     ru: {
@@ -193,7 +195,9 @@
       'projects.more': 'Все публичные проекты на GitHub',
       'contact.links': 'Прямые контакты',
       'form.required': 'Все поля обязательны для заполнения.',
-      'contact.email': 'Почта'
+      'contact.email': 'Почта',
+      'edu.school.name': 'Специализированный лицей № 178',
+      'edu.school.meta': 'Алматы · окончил в 2024 году'
     },
 
     en: {
@@ -286,7 +290,9 @@
       'projects.more': 'All public projects on GitHub',
       'contact.links': 'Direct contacts',
       'form.required': 'All fields are required.',
-      'contact.email': 'E-mail'
+      'contact.email': 'E-mail',
+      'edu.school.name': 'Specialized Lyceum No. 178',
+      'edu.school.meta': 'Almaty · graduated in 2024'
     }
   };
 
