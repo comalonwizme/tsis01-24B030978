@@ -2,7 +2,7 @@
 
 Review date: 2026-12-06. Reviewer: a separate Claude Code subagent (general-purpose agent type, same model family as the main agent, Claude Opus 5.5) started with the Agent tool. It had **not** seen the development conversation, the `ai/` exchanges or the other `docs/` files. It only read the inputs listed below and did not modify any file. The main agent then reproduced each important finding with a command or test before proposing a decision.
 
-Student confirmation of the final decisions: TODO(STUDENT) confirm (or change) each decision in the table below.
+Student confirmation of the final decisions: **confirmed** by the student on 2026-12-06, with no changes ("подтверждаю решения ревью", [ai/exchange-10.md](../ai/exchange-10.md)). The confirmation came after tag `v1.0`, so the tagged version still shows this line as a TODO.
 
 ## Context given to the agent
 
