@@ -206,6 +206,12 @@ def run(base, browser_name, browser, out, use_axe):
     r.add("C10", resp is not None and resp.status == 404 and has_buttons,
           f"missing path: status={resp.status if resp else None} site 404 page with language buttons={has_buttons}")
     page.screenshot(path=str(out / f"{browser_name}-missing-path.png"), full_page=True)
+    # D-04: the deliberate 404 makes Chromium log "Failed to load resource ... 404" for the main document.
+    # That message is expected for this request only; any other error still fails C09.
+    unexpected = [e for e in page.errors if "status of 404" not in e]
+    r.add("C09", not unexpected, f"missing path: unexpected errors={unexpected} "
+                                 f"(expected 404 messages ignored={len(page.errors) - len(unexpected)})")
+    page.errors.clear()
     page.goto(urljoin(base, "404.html"), wait_until="networkidle")
     settle(page)
     for lang in LANGS:
