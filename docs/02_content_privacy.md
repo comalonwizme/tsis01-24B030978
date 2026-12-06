@@ -14,13 +14,13 @@ All text strings live in `src/assets/js/i18n.js` under the same key in `kk`, `ru
 | Intro: name, "3rd-year software engineering student at KBTU", short summary | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
 | Education: KBTU, Almaty, 2024–2028 | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
 | Education: faculty (Information Technologies) and programme (Computer Systems and Software; ru/kk forms of ВТиПО) | done | done | done | Student message, exchange 08 | Aliaidar Abilmansur |
-| Education: previous high school (name, city, year) | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
+| Education: previous high school (Specialized Lyceum No. 178, Almaty, graduated 2024) | done | done | done | Student message, exchange 09 | Aliaidar Abilmansur |
 | Completed subjects (8, one line each) | done | done | done | Subject names from the student (exchange 08); one-line descriptions written by the agent, to be reviewed by the student | Aliaidar Abilmansur |
 | Technical skills: C++, Go, Python, TypeScript, Docker, automated tests, CI/CD | planned | planned | planned | Student fact list | Aliaidar Abilmansur |
 | Project: NeuroDent (sole developer; modules from registration to CRM; Docker, tests, CI/CD) | planned | planned | planned | Student fact list; no code, links, client data or screenshots | Aliaidar Abilmansur (text); the product itself is a commercial secret and is not shown |
 | Other public projects: Volunteer.kz, Smart Campus Room Checker, Reinforcement Learning: Minecraft (HTTPS links to public GitHub repositories) | done | done | done | Student's public GitHub repositories (README files) | Aliaidar Abilmansur |
-| Achievements | blocked | blocked | blocked | TODO(STUDENT); "none" if none | Aliaidar Abilmansur |
-| Extracurricular activities | blocked | blocked | blocked | TODO(STUDENT) | Aliaidar Abilmansur |
+| Achievements (Regional Olympiad in Informatics, 3rd place, 2024; ICPC quarterfinal, 7th place among KBTU teams) | done | done | done | Student message, exchange 09 | Aliaidar Abilmansur |
+| Extracurricular activities (Alatau Hub incubation programme, startup finalist) | done | done | done | Student message, exchange 09; the startup is not named | Aliaidar Abilmansur |
 | Interests (algorithms, how computers work, threads and concurrency, hardware and software) | done | done | done | Student message, exchange 08 | Aliaidar Abilmansur |
 | Languages spoken: Kazakh, Russian, English (B2) | planned | planned | planned | Student fact list (to be confirmed) | Aliaidar Abilmansur |
 | Future plans: growth as an engineer (hardware to OS, multithreading, algorithms); software engineer role (backend / full-stack / ML) | done | done | done | Student fact list; wording drafted by the agent at the student's request (exchange 08) | Aliaidar Abilmansur |
@@ -76,7 +76,7 @@ If a photo or name of another person is ever added: TODO(STUDENT): obtain and re
 | Copyright | Copied text, images, icons, fonts or layout from other sites | Own wording; own inline SVG icons; system fonts only; reference sites (karpathy.ai, mihaileric.com) used for inspiration only; every reused item listed in [LICENSES.md](../LICENSES.md) |
 | False claims | The AI assistant invents achievements, grades, certificates, test results, checkpoints or AI exchanges | Only the student's fact list is used; gaps are `TODO(STUDENT)`; "none", "Not performed" or "Did not take place" is written where something did not happen; the student reviews every string |
 | Bias in generated text | Exaggerated self-promotion, gendered or culturally biased phrasing, uneven quality between languages (e.g. English polished, Kazakh weaker) | Plain, factual tone; same structure and meaning in all three languages; the student reviews kk and ru as a native speaker |
-| Account security | GitHub or InfinityFree account takeover, leaked FTP password | 2FA on GitHub and InfinityFree (TODO(STUDENT): confirm it is enabled); FTP credentials only in the hosting panel or a local password manager, never in the repository; `.gitignore` covers `.env` and logs |
+| Account security | GitHub or InfinityFree account takeover, leaked FTP password | 2FA enabled on GitHub (confirmed by the student, exchange 09); 2FA on InfinityFree not confirmed; FTP credentials only in the hosting panel or a local password manager, never in the repository; `.gitignore` covers `.env` and logs |
 | Secrets in the public repository | Tokens or credentials committed and kept in history | No secrets are needed by the site; secret scan of the full history before v1.0 |
 | Visitor privacy | The site tracks visitors | No cookies, analytics or third-party requests; `localStorage` holds only the language code |
 

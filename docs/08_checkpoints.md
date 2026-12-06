@@ -2,6 +2,8 @@
 
 For each checkpoint: what is prepared for presentation (from the repository), and what actually happened. Only real events are recorded. If a checkpoint did not take place, the student writes "Did not take place".
 
+Student statement (2026-12-06, exchange 09): none of the five checkpoints took place ("Не проводились").
+
 ## 01 Requirements
 
 What would be presented:
@@ -9,11 +11,11 @@ What would be presented:
 - Public / private / omitted classification and content inventory: [02_content_privacy.md](02_content_privacy.md).
 - User stories US-01 to US-09 with acceptance criteria AC-01 to AC-15, and the two-iteration backlog: [requirements.csv](requirements.csv).
 
-What happened: TODO(STUDENT)
+What happened: Did not take place.
 
-Teacher feedback: TODO(STUDENT)
+Teacher feedback: None (the checkpoint did not take place).
 
-Changes made: TODO(STUDENT)
+Changes made: None.
 
 ## 02 Design
 
@@ -22,11 +24,11 @@ What would be presented:
 - Sequence diagram (language switching) and component diagram.
 - Architecture, multilingual plan (i18n.js, language resolution order) and design decisions DD-01 to DD-06: [03_design.md](03_design.md).
 
-What happened: TODO(STUDENT)
+What happened: Did not take place.
 
-Teacher feedback: TODO(STUDENT)
+Teacher feedback: None (the checkpoint did not take place).
 
-Changes made: TODO(STUDENT)
+Changes made: None.
 
 ## 03 Prototype
 
@@ -34,11 +36,11 @@ What would be presented:
 - The first local or deployed version of `src/` in all three languages.
 - Repository structure, commit history and the risks identified so far (RK-01 to RK-09).
 
-What happened: TODO(STUDENT)
+What happened: Did not take place.
 
-Teacher feedback: TODO(STUDENT)
+Teacher feedback: None (the checkpoint did not take place).
 
-Changes made: TODO(STUDENT)
+Changes made: None.
 
 ## 04 Quality
 
@@ -47,11 +49,11 @@ What would be presented:
 - Executed tests, defects found and their fixes; manual test with another person (only if it took place).
 - Agentic review findings and decisions: [05_ai_review.md](05_ai_review.md).
 
-What happened: TODO(STUDENT)
+What happened: Did not take place.
 
-Teacher feedback: TODO(STUDENT)
+Teacher feedback: None (the checkpoint did not take place).
 
-Changes made: TODO(STUDENT)
+Changes made: None.
 
 ## 05 Launch
 
@@ -60,8 +62,8 @@ What would be presented:
 - Reflection: [07_reflection.md](07_reflection.md).
 - A short live demonstration (language switching, mobile layout, contact form, 404 page).
 
-What happened: TODO(STUDENT)
+What happened: Did not take place.
 
-Teacher feedback: TODO(STUDENT)
+Teacher feedback: None (the checkpoint did not take place).
 
-Changes made: TODO(STUDENT)
+Changes made: None.
