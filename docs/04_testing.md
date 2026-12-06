@@ -60,6 +60,7 @@ Run results (local server, 2026-12-06):
 | 3. After debugging fixes | `docs/evidence/tests/run-3-debugging/` | 20/21 | 20/21 | C17 (previous high school not provided) |
 | 4. After refactoring (exchange 05) | `docs/evidence/tests/run-4-refactoring/` | 20/21 | 20/21 | C17 (unchanged; behaviour preserved). `check_i18n.py`: OK, 89 keys per language, 1 expected warning |
 | 5. After review fixes (exchange 06) | `docs/evidence/tests/run-5-review/` | 20/21 | 20/21 | C17 (unchanged); no-JS form hidden (T-30); 0 axe violations |
+| 6. After the student's content facts (exchange 09) | `docs/evidence/tests/run-6-content/` | 21/21 | 21/21 | none; 0 axe violations |
 
 ## Traceability (AC → test → result)
 
@@ -74,7 +75,7 @@ Generated from `requirements.csv` and `tests.csv` by `docs/evidence/scripts/trac
 | AC-04 | US-02 | FR-02 | T-04 | PASS | PASS |
 | AC-05 | US-03 | FR-11 | T-05 | PASS | PASS |
 | AC-06 | US-03 | FR-11 | T-06, T-29 | PASS, PASS | PASS |
-| AC-07 | US-04 | FR-04 | T-07 | FAIL | FAIL |
+| AC-07 | US-04 | FR-04 | T-07, T-32 | FAIL, PASS | PASS |
 | AC-08 | US-04 | FR-04 | T-08, T-24 | FAIL, PASS | PASS |
 | AC-09 | US-05 | FR-07 | T-09 | PASS | PASS |
 | AC-10 | US-05 | FR-07 | T-10 | PASS | PASS |
@@ -84,13 +85,13 @@ Generated from `requirements.csv` and `tests.csv` by `docs/evidence/scripts/trac
 | AC-14 | US-08 | FR-10 | T-15 | PASS | PASS |
 | AC-15 | US-09 | FR-11 | T-16 | PASS | PASS |
 
-Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS), T-30 (security, PASS), T-31 (accessibility, PASS).
-Totals: 31 tests, 25 PASS, 6 FAIL.
+Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS), T-30 (security, PASS), T-31 (accessibility, PASS), T-33 (manual, PASS).
+Totals: 33 tests, 27 PASS, 6 FAIL.
 <!-- traceability:end -->
 
 ## Manual user testing
 
-Status: **Not performed yet.** It must be done by at least one other person on a real device. TODO(STUDENT): run the session and fill in the table. Use only the tester's first name or initials (with their consent).
+Status: **Performed (reported by the student).** On 2026-12-06 the student reported that the manual test with another person took place and that everything worked ("Тестирование прошло, все классно"). Only this summary was provided: the tester, device, browser and notes per checklist item were not recorded, so the table holds only what is known (T-33). TODO(STUDENT): optionally add the tester's initials and device.
 
 Checklist for the tester (give them the site URL, no other instructions):
 
@@ -107,7 +108,7 @@ Checklist for the tester (give them the site URL, no other instructions):
 
 | # | Tester (first name or initials) | Device | Browser | Task (checklist item) | Observed result | Issue |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TODO(STUDENT) | | | | | |
+| 1 | Not recorded | Not recorded | Not recorded | Checklist 1–10 | Student's report: everything worked | None reported |
 
 Issues found here go to `tests.csv` with category `manual` and to the defect table below.
 
@@ -117,7 +118,7 @@ Every FAIL from the testing stage was analysed (root cause first), fixed with it
 
 | Defect | test_id | Root cause | Fix | Commit |
 | --- | --- | --- | --- | --- |
-| D-01a | T-07 | Content missing: the previous high school was not provided (programme and faculty were later provided) | Programme and faculty added; the school still has to come from the student | 717bf34 (partial); open: TODO(STUDENT) |
+| D-01a | T-07 | Content missing: the previous high school was not provided (programme and faculty were later provided) | Programme and faculty added; the school added after the student provided it (exchange 09); re-test T-32 PASS | 717bf34, b3f3c2e |
 | D-01b | T-08 → T-24 | Content missing: no subjects were provided at implementation time | 8 subjects from the student's list, with one-line descriptions in kk/ru/en | 717bf34 |
 | D-02 | T-12 → T-25 | `CONTACT_EMAIL` was empty because no public e-mail had been approved | Student approved aliaidarmm0@gmail.com; set as the mailto target | 717bf34 |
 | D-03 | T-14 → T-26 | Test environment: Python `http.server` does not read `.htaccess`, so `ErrorDocument 404 /404.html` was never applied locally | `docs/evidence/scripts/serve.py` serves `404.html` with status 404 for missing paths, mirroring production; the Apache rule itself is checked after deployment | 999d53b |

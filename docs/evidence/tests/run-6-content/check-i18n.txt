@@ -1,0 +1,3 @@
+keys: kk=98 ru=98 en=98; used in HTML/JS: 98
+WARN   ru equals en (check it is meant to be untranslated): form.mail.emailLabel = 'E-mail'
+RESULT: OK / 1 warning(s)
