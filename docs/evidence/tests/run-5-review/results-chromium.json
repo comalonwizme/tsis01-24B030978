@@ -1,0 +1,191 @@
+{
+  "base_url": "<BASE_URL>",
+  "base_host": "127.0.0.1:8000",
+  "base_scheme": "http",
+  "browser": "chromium",
+  "browser_version": "159.0.8154.6",
+  "started": "2026-12-06 22:51:23",
+  "checks": {
+    "C04": {
+      "ok": true,
+      "details": [
+        "PASS index: charset=utf-8 viewport=True title='Aliaidar Abilmansur — student developer, KBTU'"
+      ]
+    },
+    "C03": {
+      "ok": true,
+      "details": [
+        "PASS sections found=['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy'] missing=[]"
+      ]
+    },
+    "C01": {
+      "ok": true,
+      "details": [
+        "PASS click lang-kk: html lang=kk pressed=['lang-kk']",
+        "PASS click lang-ru: html lang=ru pressed=['lang-ru']",
+        "PASS click lang-en: html lang=en pressed=['lang-en']",
+        "PASS click lang-kk: html lang=kk pressed=['lang-kk']"
+      ]
+    },
+    "C02": {
+      "ok": true,
+      "details": [
+        "PASS kk: title='Aliaidar Abilmansur — студент-әзірлеуші, ҚБТУ' desc=True alt=True navMismatch=[] textMismatch=[]",
+        "PASS ru: title='Aliaidar Abilmansur — студент-разработчик, КБТУ' desc=True alt=True navMismatch=[] textMismatch=[]",
+        "PASS en: title='Aliaidar Abilmansur — student developer, KBTU' desc=True alt=True navMismatch=[] textMismatch=[]",
+        "PASS kk: title='Aliaidar Abilmansur — студент-әзірлеуші, ҚБТУ' desc=True alt=True navMismatch=[] textMismatch=[]"
+      ]
+    },
+    "C05": {
+      "ok": true,
+      "details": [
+        "PASS kk: images without alt=0",
+        "PASS ru: images without alt=0",
+        "PASS en: images without alt=0",
+        "PASS kk: images without alt=0"
+      ]
+    },
+    "C07": {
+      "ok": true,
+      "details": [
+        "PASS anchors checked=['activities', 'contact', 'education', 'intro', 'main', 'plans', 'privacy', 'projects', 'subjects'] missing=[]",
+        "PASS 200 <BASE_URL>/",
+        "PASS 200 <BASE_URL>/assets/css/styles.css",
+        "PASS 200 <BASE_URL>/assets/img/aliaidar-abilmansur.jpg",
+        "PASS 200 <BASE_URL>/assets/js/i18n.js",
+        "PASS 200 <BASE_URL>/assets/js/main.js",
+        "PASS 200 <BASE_URL>/favicon.svg",
+        "PASS 200 https://comalonwizme.github.io/smart-campus-room-checker/",
+        "PASS 200 https://github.com/comalonwizme",
+        "PASS 200 https://github.com/comalonwizme/ashyq_jurek_volunteers",
+        "PASS 200 https://github.com/comalonwizme/reinforcement-learning-minecraft",
+        "PASS 200 https://github.com/comalonwizme/smart-campus-room-checker",
+        "PASS 200 https://t.me/wonsoor"
+      ]
+    },
+    "C08": {
+      "ok": true,
+      "details": [
+        "PASS <BASE_URL>/: insecure URL strings=0",
+        "PASS <BASE_URL>/assets/css/styles.css: insecure URL strings=0",
+        "PASS <BASE_URL>/assets/js/i18n.js: insecure URL strings=0",
+        "PASS <BASE_URL>/assets/js/main.js: insecure URL strings=0",
+        "PASS insecure network requests=[]"
+      ]
+    },
+    "C09": {
+      "ok": true,
+      "details": [
+        "PASS index console/page errors=[]",
+        "PASS kk 375px errors=[]",
+        "PASS ru 375px errors=[]",
+        "PASS en 375px errors=[]",
+        "PASS missing path: unexpected errors=[] (expected 404 messages ignored=1)",
+        "PASS 404 errors=[]",
+        "PASS kk form errors=[]",
+        "PASS ru form errors=[]",
+        "PASS en form errors=[]"
+      ]
+    },
+    "C06": {
+      "ok": true,
+      "details": [
+        "PASS kk 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7",
+        "PASS ru 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7",
+        "PASS en 375px: scrollWidth=375 clientWidth=375 visible buttons=3 nav=7/7"
+      ]
+    },
+    "C10": {
+      "ok": true,
+      "details": [
+        "PASS missing path: status=404 site 404 page with language buttons=True"
+      ]
+    },
+    "C11": {
+      "ok": true,
+      "details": [
+        "PASS 404.html kk: html lang=kk title='Бет табылмады — Aliaidar Abilmansur'",
+        "PASS 404.html ru: html lang=ru title='Страница не найдена — Aliaidar Abilmansur'",
+        "PASS 404.html en: html lang=en title='Page not found — Aliaidar Abilmansur'",
+        "PASS home link present=True",
+        "PASS home link leads to <BASE_URL>/"
+      ]
+    },
+    "C12": {
+      "ok": true,
+      "details": [
+        "PASS kk empty submit: messages match=True focus=cf-name sample='Электрондық пошта мекенжайыңызды жазыңыз.'",
+        "PASS kk invalid e-mail message shown in kk=True",
+        "PASS ru empty submit: messages match=True focus=cf-name sample='Введите адрес e-mail.'",
+        "PASS ru invalid e-mail message shown in ru=True",
+        "PASS en empty submit: messages match=True focus=cf-name sample='Please enter your e-mail address.'",
+        "PASS en invalid e-mail message shown in en=True"
+      ]
+    },
+    "C13": {
+      "ok": true,
+      "details": [
+        "PASS valid form: status='Your e-mail app should open now with the message ready. If nothing happens, your device may have no e-mail app set up.'"
+      ]
+    },
+    "C14": {
+      "ok": true,
+      "details": [
+        "PASS 1280px: hash=#projects heading top=133 header bottom=57",
+        "PASS 375px: hash=#projects heading top=153 header bottom=97"
+      ]
+    },
+    "C15": {
+      "ok": true,
+      "details": [
+        "PASS after clicking RU and reload: html lang=ru stored='ru'",
+        "PASS localStorage keys=['lang']",
+        "PASS stored en + ?lang=kk: html lang=kk"
+      ]
+    },
+    "C16": {
+      "ok": true,
+      "details": [
+        "PASS first Tab focus=skip-link",
+        "PASS Tab reaches language buttons=True (28 stops)",
+        "PASS focus without visible outline=[]"
+      ]
+    },
+    "C17": {
+      "ok": false,
+      "details": [
+        "FAIL education entries=1 (need KBTU + previous school)",
+        "PASS subject items=8 (need 5-8)"
+      ]
+    },
+    "C18": {
+      "ok": true,
+      "details": [
+        "PASS NeuroDent card links/images=[0]"
+      ]
+    },
+    "C19": {
+      "ok": true,
+      "details": [
+        "PASS kk: privacy storage statement shown=True",
+        "PASS ru: privacy storage statement shown=True",
+        "PASS en: privacy storage statement shown=True"
+      ]
+    },
+    "C20": {
+      "ok": true,
+      "details": [
+        "PASS JS disabled: education heading='Education' html lang=en",
+        "PASS localStorage blocked: switch to kk -> html lang=kk errors=[]"
+      ]
+    },
+    "C21": {
+      "ok": true,
+      "details": [
+        "PASS kk: axe violations=[]",
+        "PASS ru: axe violations=[]",
+        "PASS en: axe violations=[]"
+      ]
+    }
+  }
+}

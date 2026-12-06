@@ -83,8 +83,8 @@ Generated from `requirements.csv` and `tests.csv` by `docs/evidence/scripts/trac
 | AC-14 | US-08 | FR-10 | T-15 | PASS | PASS |
 | AC-15 | US-09 | FR-11 | T-16 | PASS | PASS |
 
-Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS).
-Totals: 29 tests, 23 PASS, 6 FAIL.
+Tests without an AC: T-17 (accessibility, PASS), T-18 (error-handling, FAIL), T-19 (error-handling, PASS), T-20 (browser, FAIL), T-21 (browser, PASS), T-22 (security, PASS), T-23 (security, PASS), T-27 (error-handling, PASS), T-28 (browser, PASS), T-30 (security, PASS), T-31 (accessibility, PASS).
+Totals: 31 tests, 25 PASS, 6 FAIL.
 <!-- traceability:end -->
 
 ## Manual user testing

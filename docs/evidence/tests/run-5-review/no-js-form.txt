@@ -1,0 +1,2 @@
+JS disabled: form visible = False | noscript text shown = True | direct e-mail link visible = True
+JS enabled: form visible = True | status element display = block
